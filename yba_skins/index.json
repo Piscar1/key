@@ -3804,6 +3804,51 @@
       "SHA256": "9ed63cf63d1cad55ab198935300d0ee992dddc371cba2fc63106e35db0b59c5d",
       "Instances": 254,
       "File": "models/added_9ed63cf63d1cad55ab198935300d0ee9.rbxmx"
+    },
+    "The World|Shadow The World": {
+      "Stand": "The World",
+      "Skin": "Shadow The World",
+      "ExportVersion": 6,
+      "Bytes": 608467,
+      "SHA256": "bb5c8d9df0bdf421a32475de731969b2949c37f9ab63998fe64a76d742b8f758",
+      "Instances": 579,
+      "File": "models/added_bb5c8d9df0bdf421a32475de731969b2.rbxmx"
+    },
+    "Star Platinum|Charmy Green": {
+      "Stand": "Star Platinum",
+      "Skin": "Charmy Green",
+      "ExportVersion": 6,
+      "Bytes": 280269,
+      "SHA256": "9d9f552d8bab3cb98d9fc3a2ab312ce78e8f9b67e4030a04400a398de21b5f5c",
+      "Instances": 263,
+      "File": "models/added_9d9f552d8bab3cb98d9fc3a2ab312ce7.rbxmx"
+    },
+    "Star Platinum|Gold Platinum": {
+      "Stand": "Star Platinum",
+      "Skin": "Gold Platinum",
+      "ExportVersion": 6,
+      "Bytes": 216714,
+      "SHA256": "83141727ec337fc0cdda53f4b6de2c8d2e089ee95975b130a62190af1a2b47ea",
+      "Instances": 179,
+      "File": "models/added_83141727ec337fc0cdda53f4b6de2c8d.rbxmx"
+    },
+    "Six Pistols|OVA Emperor": {
+      "Stand": "Six Pistols",
+      "Skin": "OVA Emperor",
+      "ExportVersion": 6,
+      "Bytes": 24450,
+      "SHA256": "1f8eac699a2001b60733e1ad2b70451025a5c93d6af56c80534a6f1eadcaefce",
+      "Instances": 41,
+      "File": "models/added_1f8eac699a2001b60733e1ad2b704510.rbxmx"
+    },
+    "Six Pistols|Helsing's Crossbow": {
+      "Stand": "Six Pistols",
+      "Skin": "Helsing's Crossbow",
+      "ExportVersion": 6,
+      "Bytes": 39440,
+      "SHA256": "ad55fe6c99eeb91ce563b55212d2a5c015b74358d25db01fd7d990a658f1a3e8",
+      "Instances": 59,
+      "File": "models/added_ad55fe6c99eeb91ce563b55212d2a5c0.rbxmx"
     }
   }
 }
