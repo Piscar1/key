@@ -1,1 +1,3057 @@
-{"updated":"2026-12-02","source":"ybavalues.com/calculator","items":[{"slug":"aang-wr","name":"Aang WR","value":77,"tier":"S","demand":"Average","rarity":"legendary","img":"aangwr.webp"},{"slug":"ace-mr","name":"Ace MR","value":4,"tier":"A-","demand":"Horrible","rarity":"legendary","img":"acemr.webp"},{"slug":"action-figure-sp","name":"Action Figure SP","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"actionfiguresp.webp"},{"slug":"action-figure-sptw","name":"Action Figure SPTW","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"actionfiguresptw.webp"},{"slug":"aerooh","name":"Aero Oh AEROSMITH","value":0,"tier":"F","demand":"Horrible","rarity":"Epic","img":"aerooh.webp"},{"slug":"aerosleigh-aerosmith","name":"Aerosleigh AEROSMITH","value":0.1,"tier":"B","demand":"Average","rarity":"Epic","img":"aerosleighaerosmith.webp"},{"slug":"all-star-cmoon","name":"All Star CMOON","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"allstarcmoon.webp"},{"slug":"all-star-mih","name":"All Star MIH","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"allstarmih.webp"},{"slug":"all-star-th","name":"The Other Hand","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"allstarth.webp"},{"slug":"all-star-ws","name":"All Star WS","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"allstarws.webp"},{"slug":"alternate-stw","name":"STW Alternate (ALT STW) STW","value":2,"tier":"A-","demand":"Average","rarity":"common","img":"alternatestw.webp"},{"slug":"anime-wr","name":"Anime WR","value":0.9,"tier":"B","demand":"Bad","rarity":"Common","img":"animewr.webp"},{"slug":"anti-umbral-hp","name":"Anti Umbral HP","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"anti_umbral.webp"},{"slug":"aot-anubis","name":"Sasageyo Aot ANUBIS","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"aotanubis.webp"},{"slug":"arlong-tw","name":"Arlong TW","value":12,"tier":"A+","demand":"Bad","rarity":"legendary","img":"arlong.webp"},{"slug":"arlong-twoh","name":"Arlong TWOH","value":13,"tier":"A+","demand":"Bad","rarity":"legendary","img":"arlongtwoh.webp"},{"slug":"astral-enigma-ger","name":"Astral Enigma (AE) GER","value":75,"tier":"S","demand":"Bad","rarity":"legendary","img":"astralenigmager.webp"},{"slug":"asuna-sc","name":"Asuna SC","value":0.9,"tier":"B","demand":"Average","rarity":"Legendary","img":"asuna.webp"},{"slug":"asuna-scr","name":"Asuna SCR","value":0.6,"tier":"B","demand":"Bad","rarity":"Legendary","img":"asunascr.webp"},{"slug":"autumn-vines-hp","name":"Autumn Vines HP","value":3,"tier":"A-","demand":"Bad","rarity":"Uncommon","img":"autumn_vines_hp.webp"},{"slug":"bell-pepper-cpau","name":"Bell Pepper (BPAU) CPAU","value":45,"tier":"S","demand":"Average","rarity":"epic","img":"bellpeppercpau.webp"},{"slug":"bible-ge","name":"Biblically Accurate Golden Experience","value":0,"tier":"F","demand":"Bad","rarity":"Legendary","img":"biblege.webp"},{"slug":"bible-ger","name":"Biblically Accurate Golden Experience Requiem","value":0,"tier":"F","demand":"Bad","rarity":"Legendary","img":"bibleger.webp"},{"slug":"bites-the-ice-kq","name":"Killer Queen: Bites The Ice (ICE Btd) Kq:btd","value":4,"tier":"A-","demand":"Average","rarity":"uncommon","img":"kqbti.webp"},{"slug":"black-hg","name":"Black HG","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"blackhg.webp"},{"slug":"blade-of-exile-anubis","name":"Blade Of Exile (BOE) ANUBIS","value":8,"tier":"A+","demand":"Average","rarity":"legendary","img":"bladeofexileanubis.webp"},{"slug":"bloodthirster-anubis","name":"Bloodthirster (BT) ANUBIS","value":53,"tier":"S","demand":"Average","rarity":"legendary","img":"bloodthirsteranubis.webp"},{"slug":"blue-kc","name":"Vinegar Crimson","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"bluekc.webp"},{"slug":"blue-kcr","name":"Vinegar Crimson Requiem","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"bluekcr.webp"},{"slug":"bondrewd-dd","name":"Bondrewd DD","value":110,"tier":"S","demand":"Below Average","rarity":"Legendary","img":"bondrewddd.webp"},{"slug":"bone-ge","name":"Dead GE","value":0.7,"tier":"B","demand":"Bad","rarity":"Common","img":"bonege.webp"},{"slug":"bone-ger","name":"Dead GER","value":0.6,"tier":"B","demand":"Horrible","rarity":"Common","img":"bone_ger.webp"},{"slug":"booette-stw","name":"Booette (BOO) STW","value":175,"tier":"S","demand":"Above Average","rarity":"legendary","img":"booettestw.webp"},{"slug":"boros-ger","name":"Lord Boros (BOROS) GER","value":7,"tier":"A+","demand":"Average","rarity":"legendary","img":"borosger.webp"},{"slug":"brides-requiem-cdr","name":"BRIDE'S REQUIEM CDR","value":750,"tier":"S","demand":"Very Demanded","rarity":"Epic","img":"brides_requiem_cdr.webp"},{"slug":"bubblegum-dd","name":"Bubblegum DD","value":0.9,"tier":"B","demand":"Below Average","rarity":"Common","img":"bubblegumdd.webp"},{"slug":"buggy-stw","name":"Buggy D. Clown (BUGGY) STW","value":5,"tier":"A-","demand":"Average","rarity":"epic","img":"buggy.webp"},{"slug":"candy-cane-stw","name":"Candy Cane World (CCSTW) STW","value":51,"tier":"S","demand":"Average","rarity":"epic","img":"ccstw.webp"},{"slug":"candy-corn-cmoon","name":"Candy Corn CMOON","value":0,"tier":"F","demand":"Bad","rarity":"Uncommon","img":"cccmoon.webp"},{"slug":"candy-corn-mih","name":"Candy Corn MIH","value":0,"tier":"F","demand":"Bad","rarity":"Uncommon","img":"ccmih.webp"},{"slug":"candy-corn-ws","name":"Candy Corn WS","value":0.9,"tier":"B","demand":"Below Average","rarity":"Uncommon","img":"ccws.webp"},{"slug":"casull-6p","name":"Casull 6P","value":0.9,"tier":"B","demand":"Above Average","rarity":"Epic","img":"casull.webp"},{"slug":"charged-creeper-queen-kqbtd","name":"Charged Creeper Queen KQ:BTD","value":0,"tier":"F","demand":"Bad","rarity":"Epic","img":"ccq.webp"},{"slug":"charmy-green-sp","name":"Charmy Green SP","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"charmygreensp.webp"},{"slug":"charmy-green-sptw","name":"Charmy Green SPTW","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"charmygreensptw.webp"},{"slug":"chopper-cdr","name":"Chopper CDR","value":330,"tier":"S","demand":"Average","rarity":"Legendary","img":"choppercdr.webp"},{"slug":"chromo-stf","name":"Rock Unleashed STF","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"chromostf.webp"},{"slug":"chromo-th","name":"Chromo TH","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"chromoth.webp"},{"slug":"comic-stf","name":"Comic Venom STF","value":0.4,"tier":"B","demand":"Below Average","rarity":"Legendary","img":"comicstf.webp"},{"slug":"control-devil-scr","name":"Control Devil (MAKIMA) SCR","value":7,"tier":"A+","demand":"Above Average","rarity":"epic","img":"makimasc.webp"},{"slug":"cracked-twau","name":"Cracked TWAU","value":0,"tier":"F","demand":"Below Average","rarity":"Common","img":"crackedtwau.webp"},{"slug":"crazy-idol-cd","name":"Crazy Idol (IDOL) CD","value":5,"tier":"A-","demand":"Average","rarity":"epic","img":"crazy_idol_cd.webp"},{"slug":"crazy-idol-cdr","name":"Crazy Idol CDR","value":7,"tier":"A+","demand":"Average","rarity":"Epic","img":"crazy_idol_cdr.webp"},{"slug":"crazy-idol-requiem-cdr","name":"Crazy Idol Requiem CDR","value":660,"tier":"S","demand":"Below Average","rarity":"Legendary","img":"crazy_idol_requiem_cdr.webp"},{"slug":"crazy-ruby-cd","name":"Shining Ruby CD","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"crazyrubycd.webp"},{"slug":"crazy-ruby-cdr","name":"Crazy Ruby CDR","value":0,"tier":"F","demand":"Horrible","rarity":"","img":"crazyrubycdr.webp"},{"slug":"crazy-sapphire-cdr","name":"Crazy Sapphire CDR","value":31,"tier":"S","demand":"Average","rarity":"Uncommon","img":"crazysapphirecdr.webp"},{"slug":"creamnog-cream","name":"CREAM Nog CREAM","value":0.4,"tier":"B","demand":"Above Average","rarity":"Uncommon","img":"creamnog.webp"},{"slug":"creeper-queen-kq","name":"Creeper Queen KQ","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"creeperqueen.webp"},{"slug":"creeper-queen-kqbtd","name":"Creeper Queen KQ:BTD","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"creeperqueenbtd.webp"},{"slug":"crimson-mist-ph","name":"Crimson Mist PH","value":0.9,"tier":"B","demand":"Bad","rarity":"Uncommon","img":"crimsonmistph.webp"},{"slug":"cthulu-dd","name":"Cthulu DD","value":9,"tier":"A+","demand":"Below Average","rarity":"Epic","img":"cthuludd.webp"},{"slug":"d4she-d4c","name":"D4she D4C","value":0,"tier":"F","demand":"Below Average","rarity":"Epic","img":"d4she.webp"},{"slug":"d4she-d4clt","name":"D4she D4C:LT","value":0,"tier":"F","demand":"Below Average","rarity":"Epic","img":"d4shelt.webp"},{"slug":"dark-determination-ta4","name":"Dark Determination (DDT) TA4","value":38,"tier":"S","demand":"Above Average","rarity":"epic","img":"darkdeterminationta4.webp"},{"slug":"deadeye-drifter-twau","name":"Deadeye Drifter (DDTWAU)","value":29,"tier":"S","demand":"Horrible","rarity":"Legendary","img":"ddtwau.webp"},{"slug":"deep-sea-diver-dd","name":"Deep Sea Diver DD","value":2,"tier":"A-","demand":"Horrible","rarity":"Uncommon","img":"deepseadiverdd.webp"},{"slug":"deimos-cmoon","name":"Deimos CMOON","value":0,"tier":"F","demand":"Bad","rarity":"Epic","img":"deimoscmoon.webp"},{"slug":"deimos-kcr","name":"Deimos KCR","value":0.9,"tier":"B","demand":"Above Average","rarity":"Epic","img":"deimoskcr.webp"},{"slug":"deimos-kq","name":"Deimos KQ","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"deimoskq.webp"},{"slug":"deimos-kqbtd","name":"Deimos KQ:BTD","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"deimoskqbtd.webp"},{"slug":"deimos-mih","name":"Deimos MIH","value":0,"tier":"F","demand":"Bad","rarity":"Epic","img":"deimosmih.webp"},{"slug":"deimos-ws","name":"Deimos WS","value":0,"tier":"F","demand":"Below Average","rarity":"Epic","img":"deimosws.webp"},{"slug":"devil-pepper-cpau","name":"Devil Pepper CPAU","value":0.9,"tier":"B","demand":"Below Average","rarity":"Common","img":"devilpeppercpau.webp"},{"slug":"devil4c-d4c","name":"Devil4c D4C","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"devil4cd4c.webp"},{"slug":"devil4c-d4clt","name":"Devil4c D4C:LT","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"devild4clt.webp"},{"slug":"devils-moon-cmoon","name":"Devil Moon (DMOON) C-moon","value":18,"tier":"S","demand":"Average","rarity":"epic","img":"dmooncmoon.webp"},{"slug":"devils-moon-mih","name":"Devil Moon (DMOON MIH) MIH","value":4,"tier":"A-","demand":"Below Average","rarity":"epic","img":"dmoonmih.webp"},{"slug":"diamondhead-cdr","name":"Diamondhead CDR","value":100,"tier":"S","demand":"Average","rarity":"Epic","img":"diamondheadcdr.webp"},{"slug":"digital-sptw","name":"Digital Star Platinum (DSPTW) SPTW","value":5,"tier":"A-","demand":"Average","rarity":"epic","img":"digitalsptw.webp"},{"slug":"diva-down-dd","name":"Diva Down DD","value":175,"tier":"S","demand":"Above Average","rarity":"Legendary","img":"divadowndd.webp"},{"slug":"doodlebop-sw-gb","name":"Doodlebop (DOODLE) S&W:GB","value":30,"tier":"S","demand":"Below Average","rarity":"legendary","img":"doodlebop.webp"},{"slug":"eldritch-hg","name":"Eldritch HG","value":0,"tier":"F","demand":"Bad","rarity":"Uncommon","img":"eldritchhg.webp"},{"slug":"electric-turkey-cpau","name":"Electric Turkey (ETAU) CPAU","value":32,"tier":"S","demand":"Average","rarity":"Epic","img":"electric_turkey_cpau.webp"},{"slug":"electric-turkey-rhcp","name":"Electric Turkey (ET) RHCP","value":35,"tier":"S","demand":"Average","rarity":"Epic","img":"electric_turkey_rhcp.webp"},{"slug":"elf-pistols-6p","name":"Elf Pistols 6P","value":0.1,"tier":"B","demand":"Average","rarity":"Common","img":"elfpistols6p.webp"},{"slug":"elizabeth-cd","name":"Elizabeth Liones CD","value":0.2,"tier":"B","demand":"Bad","rarity":"Epic","img":"elizabethcd.webp"},{"slug":"elizabeth-cdr","name":"Elizabeth CDR","value":0.2,"tier":"B","demand":"Bad","rarity":"","img":"elizabeth_cdr.webp"},{"slug":"emperor-6p","name":"Emperor 6P","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"emperor6p.webp"},{"slug":"emperor-ova-6p","name":"Emperor Ova 6P","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"emperorova6p.webp"},{"slug":"ender-kc","name":"King Of End (KC)","value":0.2,"tier":"B","demand":"Average","rarity":"Legendary","img":"enderkc.webp"},{"slug":"ender-kcr","name":"King Of End (KCR)","value":0,"tier":"F","demand":"Below Average","rarity":"Legendary","img":"enderkcr.webp"},{"slug":"enels-pole-bb","name":"Nonosama Bo (ENEL Pole) BB","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"enelspolebb.webp"},{"slug":"fade-6p","name":"Glock Fade 6P","value":0,"tier":"F","demand":"Horrible","rarity":"Epic","img":"fade6p.webp"},{"slug":"fate-anubis","name":"Kanshou And Bakuya ANUBIS","value":0.2,"tier":"B","demand":"Average","rarity":"Epic","img":"fateanubis.webp"},{"slug":"female-kc","name":"Scarlet Queen Kcr","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"femalekc.webp"},{"slug":"female-kcr","name":"Scarlet Queen Kc","value":0,"tier":"F","demand":"Average","rarity":"Uncommon","img":"femalekcr.webp"},{"slug":"female-sp","name":"Star","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"femalesp.webp"},{"slug":"female-sptw","name":"Star Waifu (SPTW)","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"femalesptw.webp"},{"slug":"female-sptw-v2","name":"Star Waifu: The World (FEM SPTW) SPTW","value":3,"tier":"A-","demand":"Average","rarity":"epic","img":"femalesptwv2.webp"},{"slug":"female-th","name":"Female Hando TH","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"femaleth.webp"},{"slug":"festive-free-stf","name":"Festive Free STF","value":0.9,"tier":"B","demand":"Average","rarity":"Uncommon","img":"festivefreestf.webp"},{"slug":"festive-sptw","name":"Festive Platinum (FSPTW) SPTW","value":70,"tier":"S","demand":"Average","rarity":"epic","img":"festivesptw.webp"},{"slug":"festive-tw","name":"Festive World (FTW) TW","value":15,"tier":"S","demand":"Average","rarity":"epic","img":"festivetw.webp"},{"slug":"festive-twoh","name":"Festive World (FTWOH) TWOH","value":16,"tier":"S","demand":"Average","rarity":"epic","img":"festivetwoh.webp"},{"slug":"forged-in-hell-mih","name":"Forged By Hell (FIH) MIH","value":9,"tier":"A+","demand":"Below Average","rarity":"common","img":"forgedinhellmih.webp"},{"slug":"frieza-cpau","name":"Golden Frieza CPAU","value":0,"tier":"F","demand":"Below Average","rarity":"Legendary","img":"frieza_cpau.webp"},{"slug":"frieza-rhcp","name":"Golden Frieza RHCP","value":0,"tier":"F","demand":"Below Average","rarity":"Legendary","img":"freizarhcp.webp"},{"slug":"frost-hg","name":"Frost HG","value":0.2,"tier":"B","demand":"Below Average","rarity":"Common","img":"frosthg.webp"},{"slug":"frostbite-kq","name":"Frostbite (FB) KQ","value":57,"tier":"S","demand":"Good","rarity":"epic","img":"frostbitekq.webp"},{"slug":"frostbite-kqbtd","name":"Frostbite (FB Btd) KQ:BTD","value":9,"tier":"A+","demand":"Above Average","rarity":"epic","img":"frostbitebtd.webp"},{"slug":"frozone-wa","name":"Frozone WA","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"frozone.webp"},{"slug":"fury-nautilodaunt-dd","name":"Fury Nautilodaunt DD","value":15,"tier":"S","demand":"Bad","rarity":"Epic","img":"fury_nautilodaunt_dd.webp"},{"slug":"ghost-tw","name":"Ghost World (GTW) TW","value":85,"tier":"S","demand":"Below Average","rarity":"legendary","img":"ghosttw.webp"},{"slug":"ghostface-scr","name":"Ghostface (GF) SCR","value":36,"tier":"S","demand":"Average","rarity":"legendary","img":"ghostfacescr.webp"},{"slug":"gilded-diamond-cdr","name":"Gilded Diamond CDR","value":23,"tier":"S","demand":"Bad","rarity":"Uncommon","img":"gildeddiamondcdr.webp"},{"slug":"glacier-trackstar-wa","name":"Glacier Trackstar WA","value":0.9,"tier":"B","demand":"Average","rarity":"Uncommon","img":"glaciertrackstarwa.webp"},{"slug":"glock-6p","name":"Glock-18 6P","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"glock6p.webp"},{"slug":"gojo-stw","name":"Go/jo STW","value":56,"tier":"S","demand":"Average","rarity":"legendary","img":"gojostw.webp"},{"slug":"goku-black-kcr","name":"Goku Black (GB) KCR","value":15,"tier":"S","demand":"Average","rarity":"epic","img":"gokublackkcr.webp"},{"slug":"gold-and-wet-sw","name":"Gold And Wet S&W","value":0,"tier":"F","demand":"Bad","rarity":"Common","img":"goldandwetsw.webp"},{"slug":"gold-and-wet-sw-gb","name":"Gold And Wet S&W:GB","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"goldandwet_sw_gb.webp"},{"slug":"grim-reaper-kcr","name":"Grim Reaper (GRIM) KCR","value":65,"tier":"S","demand":"Average","rarity":"legendary","img":"grimreaperkcr.webp"},{"slug":"grinch-cmoon","name":"Grinch CMOON","value":0.9,"tier":"B","demand":"Horrible","rarity":"Legendary","img":"grinchcmoon.webp"},{"slug":"grinch-mih","name":"Grinch MIH","value":0.9,"tier":"B","demand":"Horrible","rarity":"Legendary","img":"grinchmih.webp"},{"slug":"grinch-ws","name":"The Grinch (GRINCH) WS","value":2,"tier":"A-","demand":"Below Average","rarity":"Legendary","img":"grinchws.webp"},{"slug":"gtwoh","name":"Ghost World (GTWOH) TWOH","value":70,"tier":"S","demand":"Average","rarity":"legendary","img":"gtwoh.webp"},{"slug":"gummy-worm-bb","name":"Gummy Worm BB","value":0.9,"tier":"B","demand":"Bad","rarity":"Uncommon","img":"gummy_worm_bb.webp"},{"slug":"headhunter-6p","name":"Headhunter 6P","value":0.9,"tier":"B","demand":"Above Average","rarity":"Legendary","img":"headhunter6p.webp"},{"slug":"heaven-experience-ge","name":"Heaven Spirit GE","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"heaven_experience.webp"},{"slug":"heaven-ger","name":"Heaven Spirit GER","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"heavenger.webp"},{"slug":"heavens-act-4-ta4","name":"Heaven Act 4 (HA4) TA4","value":2,"tier":"A-","demand":"Average","rarity":"common","img":"ha4.webp"},{"slug":"helsing-crossbow-6p","name":"Helsing Crossbow 6P","value":7,"tier":"A+","demand":"Below Average","rarity":"Epic","img":"helsing_crossbow_6p.webp"},{"slug":"hexed-ger","name":"Hexed GER","value":0.9,"tier":"B","demand":"Average","rarity":"Uncommon","img":"hger.webp"},{"slug":"hjsptw","name":"Haunted Jacko (HSPTW) SPTW","value":210,"tier":"S","demand":"Above Average","rarity":"Legendary","img":"hjsptw.webp"},{"slug":"holiday-tangle-hp","name":"Holiday Tangle (HT) HP","value":5,"tier":"A+","demand":"Average","rarity":"epic","img":"holidaytangle.webp"},{"slug":"hollow-ace-cream","name":"Hollow Ace CREAM","value":4.5,"tier":"A-","demand":"Below Average","rarity":"Legendary","img":"hollow_ace_cream.webp"},{"slug":"hollys-sickness-hp","name":"Holly's Sickness HP","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"hollyssicknesshp.webp"},{"slug":"horseman-of-heaven-mih","name":"Horseman Of Heaven (HOH) MIH","value":60,"tier":"S","demand":"Average","rarity":"legendary","img":"hoh.webp"},{"slug":"ice-cpau","name":"Ice Cold Chilli Pepper Au (CPAU)","value":0.1,"tier":"B","demand":"Below Average","rarity":"Uncommon","img":"ice_cpau.webp"},{"slug":"ice-rhcp","name":"Ice Cold Chilli Pepper (ICE RHCP)","value":0.1,"tier":"B","demand":"Average","rarity":"Uncommon","img":"icerhcp.webp"},{"slug":"itachi-kcr","name":"Rogue Ninja (ITACHI) KCR","value":7,"tier":"A+","demand":"Average","rarity":"legendary","img":"itachikcr.webp"},{"slug":"jack-sp","name":"Jack-o-platinum (JSP) SP","value":21,"tier":"S","demand":"Below Average","rarity":"epic","img":"jacksp.webp"},{"slug":"jack-sptw","name":"Jack-o-platinum (JSPTW) SPTW","value":20,"tier":"S","demand":"Average","rarity":"epic","img":"jacksptw.webp"},{"slug":"jade-peace-cd","name":"Jade Peace CD","value":0.1,"tier":"B","demand":"Above Average","rarity":"Uncommon","img":"jadepeacecd.webp"},{"slug":"jade-peace-cdr","name":"Jade Peace CDR","value":0.2,"tier":"B","demand":"Above Average","rarity":"","img":"jadepeacecdr.webp"},{"slug":"jade-serenity-cdr","name":"Jade Serenity CDR","value":18,"tier":"S","demand":"Below Average","rarity":"Common","img":"jadeserenitycdr.webp"},{"slug":"jaguar-sp","name":"Jaguar SP","value":0,"tier":"F","demand":"Average","rarity":"Uncommon","img":"jaguarsp.webp"},{"slug":"jaguar-sptw","name":"Jaguar SPTW","value":0,"tier":"F","demand":"Bad","rarity":"Uncommon","img":"jaguarsptw.webp"},{"slug":"jester-kc","name":"Jester Crimson (JKC) KC","value":5,"tier":"A-","demand":"Below Average","rarity":"uncommon","img":"jesterkc.webp"},{"slug":"jester-kcr","name":"Jester Crimson (JKCR) KCR","value":3,"tier":"A-","demand":"Below Average","rarity":"uncommon","img":"jesterkcr.webp"},{"slug":"joes-pride-anubis","name":"Joe's Pride (JP) ANUBIS","value":34,"tier":"S","demand":"Average","rarity":"legendary","img":"joespride.webp"},{"slug":"kikoku-anubis","name":"Kikoku ANUBIS","value":0.8,"tier":"B","demand":"Average","rarity":"Epic","img":"kikokuanubis.webp"},{"slug":"killer-reveal-kq","name":"Killer Reveal KQ","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"killerrevealkq.webp"},{"slug":"killer-reveal-kqbtd","name":"Killer Reveal KQ:BTD","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"killerrevealkqbtd.webp"},{"slug":"killua-cpau","name":"Killua CPAU","value":32,"tier":"S","demand":"Below Average","rarity":"legendary","img":"killua.webp"},{"slug":"korra-wr","name":"Korra WR","value":54,"tier":"S","demand":"Average","rarity":"legendary","img":"korra.webp"},{"slug":"krampus-kcr","name":"King Crampus (KRAMPUS) KCR","value":4,"tier":"A-","demand":"Average","rarity":"uncommon","img":"krampuskcr.webp"},{"slug":"lightbringer-twoh","name":"Lightbringer (LB) TWOH","value":31,"tier":"S","demand":"Average","rarity":"legendary","img":"lightbringertwoh.webp"},{"slug":"linked-sword-anubis","name":"Linked Sword ANUBIS","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"linkedswordanubis.webp"},{"slug":"luffy-sp","name":"Luffy Gear 4 (LUFFY) SP","value":1.5,"tier":"A-","demand":"Average","rarity":"Legendary","img":"luffysp.webp"},{"slug":"luffy-sptw","name":"Luffy SPTW","value":0.9,"tier":"B","demand":"Below Average","rarity":"Legendary","img":"luffysptw.webp"},{"slug":"made-in-christmas-future-mih","name":"Made In Christmas Future (MICF) MIH","value":71,"tier":"S","demand":"Average","rarity":"legendary","img":"micf.webp"},{"slug":"made-in-pibble-mih","name":"Made In Pibble (MIP) MIH","value":15,"tier":"S","demand":"Bad","rarity":"uncommon","img":"madeinpibblemih.webp"},{"slug":"magellan-ph","name":"Magellan PH","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"magellanph.webp"},{"slug":"manga-dd","name":"Manga DD","value":0.9,"tier":"B","demand":"Below Average","rarity":"Common","img":"mangadd.webp"},{"slug":"manga-wr","name":"Manga WR","value":0.9,"tier":"B","demand":"Bad","rarity":"Common","img":"mangawr.webp"},{"slug":"mecha-diamond-cdr","name":"Mecha Diamond CDR","value":200,"tier":"S","demand":"Above Average","rarity":"Epic","img":"mechadiamondcdr.webp"},{"slug":"megumin-kq","name":"Megumin KQ","value":0.1,"tier":"B","demand":"Below Average","rarity":"Epic","img":"meguminkq.webp"},{"slug":"megumin-kqbtd","name":"Megumin KQ:BTD","value":0.1,"tier":"B","demand":"Below Average","rarity":"Epic","img":"megumin_kqbtd.webp"},{"slug":"mermaid-dd","name":"Mermaid DD","value":4,"tier":"A-","demand":"Bad","rarity":"Uncommon","img":"mermaiddd.webp"},{"slug":"merry-and-sweet-sw","name":"Merry & Sweet (MERRY S&W) S&W","value":2.5,"tier":"A-","demand":"Bad","rarity":"epic","img":"merryandsweet_sw.webp"},{"slug":"merry-and-sweet-sw-gb","name":"Merry & Sweet (MERRY S&W:GB) S&W:GB","value":2.5,"tier":"A-","demand":"Bad","rarity":"epic","img":"merryandsweet_sw_gb.webp"},{"slug":"mintsnake-cmoon","name":"Mintsnake CMOON","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"mintsnakecmoon.webp"},{"slug":"mintsnake-mih","name":"Mintsnake MIH","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"mintsnakemih.webp"},{"slug":"mintsnake-ws","name":"Mintsnake WS","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"mintsnakews.webp"},{"slug":"mirage-of-phantoms-twoh","name":"Mirage Of Phantoms (MOP) TWOH","value":110,"tier":"S","demand":"Good","rarity":"Epic","img":"mop.webp"},{"slug":"misaka-cpau","name":"Misaka Mikoto CPAU","value":0,"tier":"F","demand":"Horrible","rarity":"Epic","img":"misaka_cpau.webp"},{"slug":"misaka-rhcp","name":"Misaka Mikoto RHCP","value":0,"tier":"F","demand":"Horrible","rarity":"Epic","img":"misaka.webp"},{"slug":"mocp-cmoon","name":"Moon Of Christmas Present (MOCP) CMOON","value":2.5,"tier":"A-","demand":"Average","rarity":"Common","img":"mocpcmoon.webp"},{"slug":"mocp-mih","name":"Moon Of Christmas Past (MOCP) MIH","value":0.2,"tier":"B","demand":"Above Average","rarity":"Common","img":"mocpmih.webp"},{"slug":"molten-scr","name":"Molted Chariot (MOLTED) SCR","value":13,"tier":"A+","demand":"Below Average","rarity":"uncommon","img":"moltenscr.webp"},{"slug":"mr-joestar-mp","name":"Mr Joestar MP","value":0,"tier":"F","demand":"Average","rarity":"","img":"mrjoestarmp.webp"},{"slug":"mr-jukes-angel-mih","name":"Mr Jukes Angel (MJA) MIH","value":11,"tier":"A+","demand":"Above Average","rarity":"legendary","img":"mja.webp"},{"slug":"mroh","name":"Magician Red Over Heaven Mroh","value":0,"tier":"F","demand":"Average","rarity":"Epic","img":"mroh.webp"},{"slug":"ms-aerosmith","name":"Ms AEROSMITH","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"msaerosmith.webp"},{"slug":"muffet-hg","name":"Muffet HG","value":2.5,"tier":"A-","demand":"Horrible","rarity":"epic","img":"muffethg.webp"},{"slug":"mustard-sp","name":"Gold SP","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"mustardsp.webp"},{"slug":"mustard-sptw","name":"Gold SPTW","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"mustardsptw.webp"},{"slug":"nah-id-win-stw","name":"Nah, I'd Win (NIW) STW","value":48,"tier":"S","demand":"Below Average","rarity":"legendary","img":"nahidwinstw.webp"},{"slug":"naruto-d4c","name":"Hidden Leaf Hero (NARUTO) D4C","value":7,"tier":"A+","demand":"Below Average","rarity":"legendary","img":"narutod4c.webp"},{"slug":"naruto-d4clt","name":"Hidden Leaf Hero (NARUTO) D4C:LT","value":7,"tier":"A+","demand":"Below Average","rarity":"Legendary","img":"narutod4clt.webp"},{"slug":"nautilodant-dd","name":"Nautilodant DD","value":10,"tier":"A+","demand":"Below Average","rarity":"Epic","img":"nautilodantdd.webp"},{"slug":"necoarc-d4clt","name":"Neco Arc (NECO) D4C:LT","value":30,"tier":"S","demand":"Average","rarity":"legendary","img":"necoarcd4clt.webp"},{"slug":"neo-tw","name":"The World 2","value":0,"tier":"F","demand":"Bad","rarity":"Common","img":"neotw.webp"},{"slug":"neo-twau","name":"Neo TWAU","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"neotwau.webp"},{"slug":"neo-twoh","name":"The World 2 (TW2OH) TWOH","value":1.5,"tier":"A-","demand":"Average","rarity":"common","img":"neotwoh.webp"},{"slug":"neon-ascension-cd","name":"Neon Ascension Diamond (NEON) CD","value":4.5,"tier":"A-","demand":"Average","rarity":"Legendary","img":"neonascensioncd.webp"},{"slug":"neon-ascension-cdr","name":"Neon Ascension CDR","value":7,"tier":"A+","demand":"Average","rarity":"","img":"neonascensioncdr.webp"},{"slug":"nerf-gun-6p","name":"Nerf Gun 6P","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"nerfgun6p.webp"},{"slug":"nether-report-wr","name":"NETHER REPORT WR","value":90,"tier":"S","demand":"Average","rarity":"Uncommon","img":"nether_report_wr.webp"},{"slug":"nexus-kc","name":"Vexus Crimson (VKC) KC","value":7,"tier":"A+","demand":"Below Average","rarity":"uncommon","img":"nexuskc.webp"},{"slug":"nexus-kcr","name":"Vexus Crimson (VKCR) KCR","value":6,"tier":"A+","demand":"Below Average","rarity":"epic","img":"nexuskcr.webp"},{"slug":"nocturne-cream","name":"Nocturne CREAM","value":0,"tier":"F","demand":"Below Average","rarity":"Epic","img":"nocturne.webp"},{"slug":"noob-twoh","name":"The Noob Over Heaven (NOOB) TWOH","value":6,"tier":"A+","demand":"Below Average","rarity":"common","img":"noobtwoh.webp"},{"slug":"nutcracker-sf","name":"The Big Nut (NUTCRACKER) SF","value":2,"tier":"A-","demand":"Horrible","rarity":"epic","img":"nutcrackersf.webp"},{"slug":"o5-keycard-mp","name":"O5 Keycard MP","value":13,"tier":"A+","demand":"Below Average","rarity":"Epic","img":"o5_keycard_mp.webp"},{"slug":"one-above-all-mih","name":"One Above All (OAA) MIH","value":3,"tier":"A-","demand":"Average","rarity":"epic","img":"oneaboveall.webp"},{"slug":"orasmith-aerosmith","name":"Cursed Aero Platinum (ORASMITH) AEROSMITH","value":6,"tier":"A+","demand":"Average","rarity":"epic","img":"orasmithaerosmith.webp"},{"slug":"oreo-kc","name":"Manga King Crimson (OREO KC)","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"oreokc.webp"},{"slug":"oreo-kcr","name":"Manga King Crimson Requiem (OREO KCR)","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"oreokcr.webp"},{"slug":"ova-scr","name":"Ova SCR","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"scrova.webp"},{"slug":"ova-sp","name":"Star Platinum Ova (SP Ova)","value":0.5,"tier":"B","demand":"Above Average","rarity":"Uncommon","img":"ovasp.webp"},{"slug":"ova-sptw","name":"Ova SPTW","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"ovasptw.webp"},{"slug":"ova-tw","name":"The World Ova (OVA TW)","value":0,"tier":"F","demand":"Below Average","rarity":"Uncommon","img":"ovatw.webp"},{"slug":"overseer-cd","name":"Crazy Overseer (OCD) CD","value":50,"tier":"S","demand":"Average","rarity":"Legendary","img":"overseercd.webp"},{"slug":"overseer-cdr","name":"Overseer CDR","value":50,"tier":"S","demand":"Average","rarity":"","img":"overseer_cdr.webp"},{"slug":"overseer-requiem-cdr","name":"Overseer Requiem CDR","value":850,"tier":"S","demand":"Above Average","rarity":"Legendary","img":"overseer_requiem_cdr.webp"},{"slug":"pekin-mp","name":"Mr. Pekin (PEKIN) MP","value":9,"tier":"A+","demand":"Below Average","rarity":"legendary","img":"pekin.webp"},{"slug":"peppermint-kc","name":"King Peppermint (PEP KC) KC","value":3,"tier":"A-","demand":"Average","rarity":"epic","img":"peppermintkc.webp"},{"slug":"peppermint-kcr","name":"King Peppermint (PEP KCR) KCR","value":2,"tier":"A-","demand":"Below Average","rarity":"epic","img":"pepkcr.webp"},{"slug":"pilgrim-platinum-sp","name":"Pilgrim Platinum SP","value":60,"tier":"S","demand":"Average","rarity":"Epic","img":"pilgrim_platinum_sp.webp"},{"slug":"pilgrim-platinum-sptw","name":"Pilgrim Platinum SPTW","value":32,"tier":"S","demand":"Average","rarity":"Epic","img":"pilgrim_platinum_sptw.webp"},{"slug":"pillage-and-plunder-sw","name":"Pillage And Plunder S&W","value":10,"tier":"A+","demand":"Below Average","rarity":"Epic","img":"pillage_and_plunder_sw.webp"},{"slug":"pillage-and-plunder-sw-gb","name":"PILLAGE AND PLUNDER S&W:GB","value":10,"tier":"A+","demand":"Below Average","rarity":"","img":"pillage_and_plunder_sw_gb.webp"},{"slug":"pinky-fingers-sf","name":"Pinky Fingers SF","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"pinkysf.webp"},{"slug":"plague-doctor-cpau","name":"Plague Doctor CPAU","value":0.9,"tier":"B","demand":"Below Average","rarity":"Common","img":"plaguedoctorcpau.webp"},{"slug":"polar-president-mp","name":"Polar President (POLAR) MP","value":7.5,"tier":"A+","demand":"Average","rarity":"epic","img":"polarpresidentmp.webp"},{"slug":"pumpkin-patch-stf","name":"Pumpkin Patch (PPSF) STF","value":2,"tier":"A-","demand":"Horrible","rarity":"uncommon","img":"pumpkinpatchstf.webp"},{"slug":"purple-hg","name":"Purple HG","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"purplehg.webp"},{"slug":"pyro-mr","name":"Pyro MR","value":2,"tier":"A-","demand":"Horrible","rarity":"epic","img":"pyro.webp"},{"slug":"red-cpau","name":"Actually Red Hot Chilli Pepper Au (ARHCPAU)","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"red_cpau.webp"},{"slug":"red-rhcp","name":"Actually Red Hot Chilli Pepper (ARHCP)","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"redrhcp.webp"},{"slug":"retro-sm","name":"Retro Scary Monsters The World (RSMTW)","value":0.2,"tier":"B","demand":"Average","rarity":"Epic","img":"retrosm.webp"},{"slug":"retro-twoh","name":"Retro The World (RTWOH) TWOH","value":33,"tier":"S","demand":"Average","rarity":"epic","img":"rtwoh.webp"},{"slug":"revenant-diamond-cdr","name":"Revenant Diamond CDR","value":690,"tier":"S","demand":"Good","rarity":"Epic","img":"revenant_diamond_cdr.webp"},{"slug":"reverse-sm","name":"Reverse SM","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"reversesm.webp"},{"slug":"roasted-turkey-mr","name":"Roasted Turkey (RT) MR","value":60,"tier":"S","demand":"Above Average","rarity":"Epic","img":"roasted_turkey_mr.webp"},{"slug":"sailor-sw","name":"Sailor S&w:gb","value":13,"tier":"A+","demand":"Average","rarity":"uncommon","img":"sailorsw.webp"},{"slug":"sakura-cd","name":"Sakura CD","value":0,"tier":"F","demand":"Bad","rarity":"Epic","img":"sakura.webp"},{"slug":"sakura-cdr","name":"Sakura CDR","value":0.1,"tier":"F","demand":"Bad","rarity":"","img":"sakuracdr.webp"},{"slug":"sao-anubis","name":"Elucidator And Dark Repulsor Sao ANUBIS","value":0.8,"tier":"B","demand":"Average","rarity":"Legendary","img":"sao.webp"},{"slug":"sc-ova","name":"SC Ova","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"sc-ova.webp"},{"slug":"scarecrow-scr","name":"Scarecrow SCR","value":205,"tier":"S","demand":"Good","rarity":"Epic","img":"scarecrow_scr.webp"},{"slug":"scary-world-twau","name":"SCARY WORLD TWAU","value":50,"tier":"S","demand":"Average","rarity":"Epic","img":"scary_world_twau.webp"},{"slug":"scp-049-kqbtd","name":"Scp-049 Kqbtd","value":17,"tier":"S","demand":"Average","rarity":"legendary","img":"scp049kqbtd.webp"},{"slug":"scp-106-dd","name":"Scp 106 DD","value":240,"tier":"S","demand":"Average","rarity":"Legendary","img":"scp_106_dd.webp"},{"slug":"scp-2521-stf","name":"●●|●●●●●|●●|● (SCP-2521) STF","value":8,"tier":"A+","demand":"Average","rarity":"epic","img":"scp2521stf.webp"},{"slug":"shadow-kq","name":"Shadow KQ","value":0.9,"tier":"B","demand":"Above Average","rarity":"Legendary","img":"shadowkq.webp"},{"slug":"shadow-kqbtd","name":"Shadow KQ:BTD","value":0.9,"tier":"B","demand":"Above Average","rarity":"Legendary","img":"shadowkqbtd.webp"},{"slug":"shadow-the-world-stw","name":"Shadow The World (STW STW) STW","value":100,"tier":"S","demand":"Average","rarity":"epic","img":"stwstw.webp"},{"slug":"shadow-the-world-tw","name":"Shadow The World (STW TW) TW","value":105,"tier":"S","demand":"Above Average","rarity":"epic","img":"stwtw.webp"},{"slug":"shanks-scr","name":"Shanks SCR","value":14,"tier":"A+","demand":"Below Average","rarity":"legendary","img":"shanksscr.webp"},{"slug":"sheared-snow-golem-mr","name":"Sheared Snow Golem MR","value":0.9,"tier":"B","demand":"Above Average","rarity":"Epic","img":"shearedsnowgolemmr.webp"},{"slug":"silver-mp","name":"Old Mr President (MR.P)","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"silvermp.webp"},{"slug":"smelter-chariot-sc","name":"Smelter Chariot SC","value":10,"tier":"A+","demand":"Bad","rarity":"Uncommon","img":"smelter_chariot_sc.webp"},{"slug":"smelter-chariot-scr","name":"Smelter Chariot SCR","value":12,"tier":"A+","demand":"Below Average","rarity":"Uncommon","img":"smelter_chariot_scr.webp"},{"slug":"snow-golem-mr","name":"Snow Golem MR","value":0.7,"tier":"B","demand":"Above Average","rarity":"Epic","img":"snowgolemmr.webp"},{"slug":"socp-cmoon","name":"Snake Of Christmas Past (SOCP) CMOON","value":0.9,"tier":"B","demand":"Average","rarity":"Legendary","img":"socp_cmoon.webp"},{"slug":"socp-mih","name":"Snake Of Christmas Past (SOCP) MIH","value":0.9,"tier":"B","demand":"Above Average","rarity":"Legendary","img":"socpmih.webp"},{"slug":"socp-ws","name":"Snake Of Christmas Past (SOCP) WS","value":12,"tier":"A+","demand":"Average","rarity":"Legendary","img":"socpws.webp"},{"slug":"soft-and-starry-sw","name":"Soft & Starry (STARRY S&W) S&W","value":1.5,"tier":"A-","demand":"Horrible","rarity":"uncommon","img":"soft_and_starry.webp"},{"slug":"soft-and-starry-sw-gb","name":"Soft & Starry (STARRY S&W:GB) S&W:GB","value":1.5,"tier":"A-","demand":"Horrible","rarity":"uncommon","img":"softandstarry_sw_gb.webp"},{"slug":"sorcerers-red-mr","name":"Sorcerers Red MR","value":0,"tier":"F","demand":"Bad","rarity":"Uncommon","img":"sorcerersredmr.webp"},{"slug":"spearmint-sc","name":"Spearmint Chariot (SPEARMINT) SC","value":2.5,"tier":"A-","demand":"Average","rarity":"epic","img":"spearmint_sc.webp"},{"slug":"spearmint-scr","name":"Spearmint Chariot (SPEARMINT SCR) SCR","value":2,"tier":"A-","demand":"Bad","rarity":"epic","img":"spearmintscr.webp"},{"slug":"spiderman-stf","name":"Spiderman STF","value":0,"tier":"F","demand":"Above Average","rarity":"Epic","img":"spidermanstf.webp"},{"slug":"spirit-bomb-anubis","name":"Spirit Bomb Sword (SBS) ANUBIS","value":15,"tier":"S","demand":"Average","rarity":"epic","img":"spiritbomb.webp"},{"slug":"spongebob-sw","name":"Spunchbob S&W (SPONGEBOB S&W)","value":0,"tier":"F","demand":"Bad","rarity":"Legendary","img":"spongebob.webp"},{"slug":"spongebob-sw-gb","name":"Spunch Bob G:b (SPONGEBOB G:b)","value":0.9,"tier":"B","demand":"Below Average","rarity":"Legendary","img":"spongebob_sw_gb.webp"},{"slug":"squidward-hg","name":"Mr. Tentacles (SQUID) HG","value":9,"tier":"A+","demand":"Below Average","rarity":"legendary","img":"squidwardhg.webp"},{"slug":"star-striped-mr","name":"Star Striped MR","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"starstripedmr.webp"},{"slug":"stone-ocean-sp","name":"Star Platinum:stone Ocean Sp:so","value":0,"tier":"F","demand":"Below Average","rarity":"Common","img":"stoneoceansp.webp"},{"slug":"stone-platinum-stf","name":"Stone Platinum STF","value":0,"tier":"F","demand":"Bad","rarity":"Uncommon","img":"stoneplatinumstf.webp"},{"slug":"stormy-wr","name":"Stormy WR","value":2,"tier":"A-","demand":"Below Average","rarity":"uncommon","img":"stormywr.webp"},{"slug":"stwoh","name":"Shadow The World (STWOH) TWOH","value":37,"tier":"S","demand":"Average","rarity":"Epic","img":"stwoh.webp"},{"slug":"sukuna-kcr","name":"Sukuna KCR","value":0.9,"tier":"B","demand":"Above Average","rarity":"Legendary","img":"sukuna.webp"},{"slug":"sumo-sp","name":"Sumo Platinum (SUMO Sptw) Sptw","value":5.5,"tier":"A+","demand":"Bad","rarity":"uncommon","img":"sumosp.webp"},{"slug":"sumo-sptw","name":"Sumo Platinum (SUMO Sp) Sp","value":6,"tier":"A+","demand":"Average","rarity":"uncommon","img":"sumosptw.webp"},{"slug":"sumo-tw","name":"Sumo World (SUMO TW) TW","value":5,"tier":"A+","demand":"Below Average","rarity":"uncommon","img":"sumotw.webp"},{"slug":"sumo-twoh","name":"Sumo World (SUMO TWOH) TWOH","value":10,"tier":"A+","demand":"Average","rarity":"uncommon","img":"sumotwoh.webp"},{"slug":"takoizu-dragon-bb","name":"Takoizu Dragon BB","value":0.8,"tier":"B","demand":"Below Average","rarity":"Epic","img":"takoizu_dragon_bb.webp"},{"slug":"thanos-th","name":"Thanos TH","value":2,"tier":"A-","demand":"Horrible","rarity":"legendary","img":"thanosth.webp"},{"slug":"the-bunny-devil-scr","name":"The Bunny Devil (BUNNY) SCR","value":250,"tier":"S","demand":"Above Average","rarity":"Legendary","img":"makima.webp"},{"slug":"the-doorman-mp","name":"The Doorman MP","value":38,"tier":"S","demand":"Bad","rarity":"Legendary","img":"the_doorman_mp.webp"},{"slug":"the-gifter-th","name":"The Gifter (GIFTER) TH","value":2.5,"tier":"A-","demand":"Bad","rarity":"Epic","img":"thegifterth.webp"},{"slug":"the-waifu-twau","name":"The Waifu Alternate Universe","value":0.9,"tier":"B","demand":"Average","rarity":"Epic","img":"thewaifutwau.webp"},{"slug":"the-waifu-v2-tw","name":"The Waifu V2 (V2) TW","value":8,"tier":"A+","demand":"Below Average","rarity":"epic","img":"v2_tw.webp"},{"slug":"the-worlds-greatest-high-tw","name":"The World Greatest High (TWGH) TW","value":2.5,"tier":"A-","demand":"Average","rarity":"epic","img":"twgh.webp"},{"slug":"the-worlds-greatest-high-twoh","name":"The World Greatest High (TWGHOH) TWOH","value":4,"tier":"A-","demand":"Average","rarity":"epic","img":"twghtwoh.webp"},{"slug":"tomb-crypt-ta4","name":"Tomb Crypt Tusk (TCT) TA4","value":51,"tier":"S","demand":"Average","rarity":"legendary","img":"tombcryptta4.webp"},{"slug":"toy-sf","name":"Toy SF","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"toysf.webp"},{"slug":"train-to-hell-d4clt","name":"Train To Hell (TTH) D4C:LT","value":2,"tier":"A-","demand":"Average","rarity":"uncommon","img":"traintohelld4clt.webp"},{"slug":"triangle-guard-d4c","name":"Triangle Guard D4C","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"triangleguard4c.webp"},{"slug":"triangle-guard-d4clt","name":"Triangle Guard D4C:LT","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"triangle_guard_d4clt.webp"},{"slug":"tsunade-cd","name":"Tsunade CD","value":0,"tier":"F","demand":"Bad","rarity":"Uncommon","img":"tsunadecd.webp"},{"slug":"tsunade-cdr","name":"Tsunade CDR","value":0.1,"tier":"F","demand":"Bad","rarity":"","img":"tsunadecdr.webp"},{"slug":"tusk-act-5-ta4","name":"Golden Retribution (TA5) TA4","value":11,"tier":"A+","demand":"Average","rarity":"uncommon","img":"ta5ta4.webp"},{"slug":"tw-sm","name":"Scary Monsters The World Smtw","value":0,"tier":"F","demand":"Average","rarity":"Uncommon","img":"twsm.webp"},{"slug":"twau-sm","name":"SM The World Alternate (SMTWAU) SM","value":7,"tier":"A+","demand":"Below Average","rarity":"legendary","img":"twausm.webp"},{"slug":"twauoh-twau","name":"TWAU Over Heaven (TWAUOH) TWAU","value":13,"tier":"A+","demand":"Average","rarity":"common","img":"twauoh.webp"},{"slug":"twohova-twoh","name":"Ova The World (TWOH Ova) TWOH","value":1.5,"tier":"A-","demand":"Average","rarity":"uncommon","img":"ovatwoh.webp"},{"slug":"twuh-tw","name":"YBA","value":0,"tier":"","demand":"Horrible","rarity":"???","img":"twuh_tw.webp"},{"slug":"twuh-twoh","name":"The World Under Hell (TWUH) TWOH","value":20,"tier":"S","demand":"Average","rarity":"uncommon","img":"twuh.webp"},{"slug":"tyrant-kc","name":"Tyrant Crimson (TKC) KC","value":15,"tier":"S","demand":"Below Average","rarity":"epic","img":"tyrantkc.webp"},{"slug":"tyrant-kcr","name":"Tyrant Crimson (TKCR) KCR","value":14,"tier":"A+","demand":"Average","rarity":"epic","img":"tyrantkcr.webp"},{"slug":"uber-spy-sc","name":"Uber Spy SC","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"uberspysc.webp"},{"slug":"uber-spy-scr","name":"Uber Spy SCR","value":0,"tier":"F","demand":"Horrible","rarity":"Uncommon","img":"uberspyscr.webp"},{"slug":"ultimate-twau","name":"Ultimate TWAU","value":0,"tier":"F","demand":"Average","rarity":"Common","img":"theworldultimatetwau.webp"},{"slug":"undead-mr","name":"Undead Flare","value":0.9,"tier":"B","demand":"Bad","rarity":"Uncommon","img":"undeadmr.webp"},{"slug":"undead-th","name":"Undead Hand TH","value":0.1,"tier":"B","demand":"Bad","rarity":"Common","img":"undeadth.webp"},{"slug":"v1-tw","name":"The Waifu (V1) TW","value":230,"tier":"S","demand":"Above Average","rarity":"EPIC","img":"v1tw.webp"},{"slug":"v1-twoh","name":"The Waifu (V1OH) TWOH","value":100,"tier":"S","demand":"Above Average","rarity":"epic","img":"v1twoh.webp"},{"slug":"v2-twoh","name":"The Waifu V2 (V2OH) TWOH","value":10,"tier":"A+","demand":"Average","rarity":"epic","img":"v2twoh.webp"},{"slug":"v3-twoh","name":"The Waifu Over Heaven (V3) TWOH","value":165,"tier":"S","demand":"Above Average","rarity":"legendary","img":"v3.webp"},{"slug":"v4-stw","name":"Shadow (V4) STW","value":150,"tier":"S","demand":"Good","rarity":"epic","img":"v4stw.webp"},{"slug":"vanilla-ice-cream","name":"Vanilla Ice CREAM","value":0,"tier":"F","demand":"Bad","rarity":"Common","img":"vanillaicecream.webp"},{"slug":"vela-nova-cmoon","name":"Vela Nova CMOON","value":0,"tier":"F","demand":"Average","rarity":"Epic","img":"velanova.webp"},{"slug":"vela-nova-mih","name":"Vela Nova MIH","value":0,"tier":"F","demand":"Bad","rarity":"Epic","img":"velanovamih.webp"},{"slug":"venom-stf","name":"Venom STF","value":0,"tier":"F","demand":"Below Average","rarity":"Epic","img":"venomstf.webp"},{"slug":"virus-vessel-ph","name":"Virus Vessel PH","value":0,"tier":"F","demand":"Bad","rarity":"Common","img":"virusvesselph.webp"},{"slug":"volcanic-diamond-cdr","name":"Volcanic Diamond CDR","value":19,"tier":"S","demand":"Bad","rarity":"Common","img":"volcanicdiamondcdr.webp"},{"slug":"volcanic-ger","name":"Volcanic GER","value":0.9,"tier":"B","demand":"Average","rarity":"Uncommon","img":"vger.webp"},{"slug":"warhammer-wa","name":"Warhammer Titan WA","value":0.1,"tier":"B","demand":"Horrible","rarity":"Legendary","img":"warhammer_wa.webp"},{"slug":"weather-reporter-wr","name":"Weather Reporter WR","value":8,"tier":"A+","demand":"Average","rarity":"epic","img":"weather_reporter.webp"},{"slug":"weather-snake-wr","name":"Weathersnake WR","value":2.5,"tier":"A-","demand":"Average","rarity":"uncommon","img":"weathersnake.webp"},{"slug":"wendigo-ta4","name":"Wendigo (WENDI) TA4","value":290,"tier":"S","demand":"Above Average","rarity":"Legendary","img":"wendigota4.webp"},{"slug":"whisper-6p","name":"Whisper 6P","value":0.9,"tier":"B","demand":"Above Average","rarity":"Legendary","img":"whisper.webp"},{"slug":"wispy-scr","name":"Ghost Chariot Requiem (WISPY)","value":0.9,"tier":"B","demand":"Below Average","rarity":"Common","img":"wispyscr.webp"},{"slug":"wispy-willow-ger","name":"Wispy Willow GER","value":40,"tier":"S","demand":"Below Average","rarity":"Epic","img":"wispy_willow_ger.webp"},{"slug":"xenoraptor-sm","name":"XENORAPTOR SM","value":525,"tier":"S","demand":"Good","rarity":"Legendary","img":"xenoraptor_sm.webp"},{"slug":"yellow-hg","name":"Yellow HG","value":0,"tier":"F","demand":"Horrible","rarity":"Common","img":"yellowhg.webp"},{"slug":"yuji-sf","name":"Itadori Yuji SF","value":0.1,"tier":"F","demand":"Horrible","rarity":"Legendary","img":"yujisf.webp"},{"slug":"yuki-cmoon","name":"Yuki Tsukumo (YUKI) C-moon","value":7,"tier":"A+","demand":"Below Average","rarity":"legendary","img":"yukicmoon.webp"},{"slug":"yuki-mih","name":"Yuki Tsukumo (YUKI MIH) MIH","value":3.5,"tier":"A-","demand":"Bad","rarity":"Legendary","img":"yukimih.webp"},{"slug":"zamasu-twoh","name":"Fused Zamasu (ZAM) TWOH","value":120,"tier":"S","demand":"Average","rarity":"legendary","img":"zamasutwoh.webp"},{"slug":"zenitsu-cpau","name":"Zenitsu (ZEN) CPAU","value":30,"tier":"S","demand":"Below Average","rarity":"legendary","img":"zenitsu.webp"},{"slug":"zeus-gow-wr","name":"Zeus Gow (ZGOW) WR","value":55,"tier":"S","demand":"Average","rarity":"legendary","img":"zeusgowwr.webp"},{"slug":"zeusop-wr","name":"Zeus Op (ZOP) WR","value":34,"tier":"S","demand":"Below Average","rarity":"epic","img":"zeus.webp"}]}
+{
+  "updated": "2026-12-05",
+  "source": "ybavalues.com/calculator",
+  "items": [
+    {
+      "slug": "aang-wr",
+      "name": "Aang WR",
+      "value": 77,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "aangwr.webp"
+    },
+    {
+      "slug": "ace-mr",
+      "name": "Ace MR",
+      "value": 4,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "legendary",
+      "img": "acemr.webp"
+    },
+    {
+      "slug": "action-figure-sp",
+      "name": "Action Figure SP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "actionfiguresp.webp"
+    },
+    {
+      "slug": "action-figure-sptw",
+      "name": "Action Figure SPTW",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "actionfiguresptw.webp"
+    },
+    {
+      "slug": "aerooh",
+      "name": "Aero Oh AEROSMITH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Epic",
+      "img": "aerooh.webp"
+    },
+    {
+      "slug": "aerosleigh-aerosmith",
+      "name": "Aerosleigh AEROSMITH",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "aerosleighaerosmith.webp"
+    },
+    {
+      "slug": "all-star-cmoon",
+      "name": "All Star CMOON",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "allstarcmoon.webp"
+    },
+    {
+      "slug": "all-star-mih",
+      "name": "All Star MIH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "allstarmih.webp"
+    },
+    {
+      "slug": "all-star-th",
+      "name": "The Other Hand",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "allstarth.webp"
+    },
+    {
+      "slug": "all-star-ws",
+      "name": "All Star WS",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "allstarws.webp"
+    },
+    {
+      "slug": "alternate-stw",
+      "name": "STW Alternate (ALT STW) STW",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "common",
+      "img": "alternatestw.webp"
+    },
+    {
+      "slug": "anime-wr",
+      "name": "Anime WR",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "animewr.webp"
+    },
+    {
+      "slug": "anti-umbral-hp",
+      "name": "Anti Umbral HP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "anti_umbral.webp"
+    },
+    {
+      "slug": "aot-anubis",
+      "name": "Sasageyo Aot ANUBIS",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "aotanubis.webp"
+    },
+    {
+      "slug": "arlong-tw",
+      "name": "Arlong TW",
+      "value": 12,
+      "tier": "A+",
+      "demand": "Bad",
+      "rarity": "legendary",
+      "img": "arlong.webp"
+    },
+    {
+      "slug": "arlong-twoh",
+      "name": "Arlong TWOH",
+      "value": 13,
+      "tier": "A+",
+      "demand": "Bad",
+      "rarity": "legendary",
+      "img": "arlongtwoh.webp"
+    },
+    {
+      "slug": "astral-enigma-ger",
+      "name": "Astral Enigma (AE) GER",
+      "value": 63,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "legendary",
+      "img": "astralenigmager.webp"
+    },
+    {
+      "slug": "asuna-sc",
+      "name": "Asuna SC",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "asuna.webp"
+    },
+    {
+      "slug": "asuna-scr",
+      "name": "Asuna SCR",
+      "value": 0.6,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "asunascr.webp"
+    },
+    {
+      "slug": "autumn-vines-hp",
+      "name": "Autumn Vines HP",
+      "value": 3,
+      "tier": "A-",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "autumn_vines_hp.webp"
+    },
+    {
+      "slug": "bell-pepper-cpau",
+      "name": "Bell Pepper (BPAU) CPAU",
+      "value": 45,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "bellpeppercpau.webp"
+    },
+    {
+      "slug": "bible-ge",
+      "name": "Biblically Accurate Golden Experience",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "biblege.webp"
+    },
+    {
+      "slug": "bible-ger",
+      "name": "Biblically Accurate Golden Experience Requiem",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "bibleger.webp"
+    },
+    {
+      "slug": "bites-the-ice-kq",
+      "name": "Killer Queen: Bites The Ice (ICE Btd) Kq:btd",
+      "value": 4,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "kqbti.webp"
+    },
+    {
+      "slug": "black-hg",
+      "name": "Black HG",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "blackhg.webp"
+    },
+    {
+      "slug": "blade-of-exile-anubis",
+      "name": "Blade Of Exile (BOE) ANUBIS",
+      "value": 8,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "bladeofexileanubis.webp"
+    },
+    {
+      "slug": "bloodthirster-anubis",
+      "name": "Bloodthirster (BT) ANUBIS",
+      "value": 53,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "bloodthirsteranubis.webp"
+    },
+    {
+      "slug": "blue-kc",
+      "name": "Vinegar Crimson",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "bluekc.webp"
+    },
+    {
+      "slug": "blue-kcr",
+      "name": "Vinegar Crimson Requiem",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "bluekcr.webp"
+    },
+    {
+      "slug": "bondrewd-dd",
+      "name": "Bondrewd DD",
+      "value": 100,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "bondrewddd.webp"
+    },
+    {
+      "slug": "bone-ge",
+      "name": "Dead GE",
+      "value": 0.7,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "bonege.webp"
+    },
+    {
+      "slug": "bone-ger",
+      "name": "Dead GER",
+      "value": 0.6,
+      "tier": "B",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "bone_ger.webp"
+    },
+    {
+      "slug": "booette-stw",
+      "name": "Booette (BOO) STW",
+      "value": 175,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "legendary",
+      "img": "booettestw.webp"
+    },
+    {
+      "slug": "boros-ger",
+      "name": "Lord Boros (BOROS) GER",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "borosger.webp"
+    },
+    {
+      "slug": "brides-requiem-cdr",
+      "name": "BRIDE'S REQUIEM CDR",
+      "value": 850,
+      "tier": "S",
+      "demand": "Very Demanded",
+      "rarity": "Epic",
+      "img": "brides_requiem_cdr.webp"
+    },
+    {
+      "slug": "bubblegum-dd",
+      "name": "Bubblegum DD",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "bubblegumdd.webp"
+    },
+    {
+      "slug": "buggy-stw",
+      "name": "Buggy D. Clown (BUGGY) STW",
+      "value": 5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "buggy.webp"
+    },
+    {
+      "slug": "candy-cane-stw",
+      "name": "Candy Cane World (CCSTW) STW",
+      "value": 51,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "ccstw.webp"
+    },
+    {
+      "slug": "candy-corn-cmoon",
+      "name": "Candy Corn CMOON",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "cccmoon.webp"
+    },
+    {
+      "slug": "candy-corn-mih",
+      "name": "Candy Corn MIH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "ccmih.webp"
+    },
+    {
+      "slug": "candy-corn-ws",
+      "name": "Candy Corn WS",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "ccws.webp"
+    },
+    {
+      "slug": "casull-6p",
+      "name": "Casull 6P",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Epic",
+      "img": "casull.webp"
+    },
+    {
+      "slug": "charged-creeper-queen-kqbtd",
+      "name": "Charged Creeper Queen KQ:BTD",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Epic",
+      "img": "ccq.webp"
+    },
+    {
+      "slug": "charmy-green-sp",
+      "name": "Charmy Green SP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "charmygreensp.webp"
+    },
+    {
+      "slug": "charmy-green-sptw",
+      "name": "Charmy Green SPTW",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "charmygreensptw.webp"
+    },
+    {
+      "slug": "chopper-cdr",
+      "name": "Chopper CDR",
+      "value": 330,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "choppercdr.webp"
+    },
+    {
+      "slug": "chromo-stf",
+      "name": "Rock Unleashed STF",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "chromostf.webp"
+    },
+    {
+      "slug": "chromo-th",
+      "name": "Chromo TH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "chromoth.webp"
+    },
+    {
+      "slug": "comic-stf",
+      "name": "Comic Venom STF",
+      "value": 0.4,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "comicstf.webp"
+    },
+    {
+      "slug": "control-devil-scr",
+      "name": "Control Devil (MAKIMA) SCR",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Above Average",
+      "rarity": "epic",
+      "img": "makimasc.webp"
+    },
+    {
+      "slug": "cracked-twau",
+      "name": "Cracked TWAU",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "crackedtwau.webp"
+    },
+    {
+      "slug": "crazy-idol-cd",
+      "name": "Crazy Idol (IDOL) CD",
+      "value": 5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "crazy_idol_cd.webp"
+    },
+    {
+      "slug": "crazy-idol-cdr",
+      "name": "Crazy Idol CDR",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "crazy_idol_cdr.webp"
+    },
+    {
+      "slug": "crazy-idol-requiem-cdr",
+      "name": "Crazy Idol Requiem CDR",
+      "value": 555,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "crazy_idol_requiem_cdr.webp"
+    },
+    {
+      "slug": "crazy-ruby-cd",
+      "name": "Shining Ruby CD",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "crazyrubycd.webp"
+    },
+    {
+      "slug": "crazy-ruby-cdr",
+      "name": "Crazy Ruby CDR",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "crazyrubycdr.webp"
+    },
+    {
+      "slug": "crazy-sapphire-cdr",
+      "name": "Crazy Sapphire CDR",
+      "value": 31,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "crazysapphirecdr.webp"
+    },
+    {
+      "slug": "creamnog-cream",
+      "name": "CREAM Nog CREAM",
+      "value": 0.4,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Uncommon",
+      "img": "creamnog.webp"
+    },
+    {
+      "slug": "creeper-queen-kq",
+      "name": "Creeper Queen KQ",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "creeperqueen.webp"
+    },
+    {
+      "slug": "creeper-queen-kqbtd",
+      "name": "Creeper Queen KQ:BTD",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "creeperqueenbtd.webp"
+    },
+    {
+      "slug": "crimson-mist-ph",
+      "name": "Crimson Mist PH",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "crimsonmistph.webp"
+    },
+    {
+      "slug": "cthulu-dd",
+      "name": "Cthulu DD",
+      "value": 9,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "cthuludd.webp"
+    },
+    {
+      "slug": "d4she-d4c",
+      "name": "D4she D4C",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "d4she.webp"
+    },
+    {
+      "slug": "d4she-d4clt",
+      "name": "D4she D4C:LT",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "d4shelt.webp"
+    },
+    {
+      "slug": "dark-determination-ta4",
+      "name": "Dark Determination (DDT) TA4",
+      "value": 35,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "darkdeterminationta4.webp"
+    },
+    {
+      "slug": "deadeye-drifter-twau",
+      "name": "Deadeye Drifter (DDTWAU)",
+      "value": 29,
+      "tier": "S",
+      "demand": "Horrible",
+      "rarity": "Legendary",
+      "img": "ddtwau.webp"
+    },
+    {
+      "slug": "deep-sea-diver-dd",
+      "name": "Deep Sea Diver DD",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "deepseadiverdd.webp"
+    },
+    {
+      "slug": "deimos-cmoon",
+      "name": "Deimos CMOON",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Epic",
+      "img": "deimoscmoon.webp"
+    },
+    {
+      "slug": "deimos-kcr",
+      "name": "Deimos KCR",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Epic",
+      "img": "deimoskcr.webp"
+    },
+    {
+      "slug": "deimos-kq",
+      "name": "Deimos KQ",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "deimoskq.webp"
+    },
+    {
+      "slug": "deimos-kqbtd",
+      "name": "Deimos KQ:BTD",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "deimoskqbtd.webp"
+    },
+    {
+      "slug": "deimos-mih",
+      "name": "Deimos MIH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Epic",
+      "img": "deimosmih.webp"
+    },
+    {
+      "slug": "deimos-ws",
+      "name": "Deimos WS",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "deimosws.webp"
+    },
+    {
+      "slug": "devil-pepper-cpau",
+      "name": "Devil Pepper CPAU",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "devilpeppercpau.webp"
+    },
+    {
+      "slug": "devil4c-d4c",
+      "name": "Devil4c D4C",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "devil4cd4c.webp"
+    },
+    {
+      "slug": "devil4c-d4clt",
+      "name": "Devil4c D4C:LT",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "devild4clt.webp"
+    },
+    {
+      "slug": "devils-moon-cmoon",
+      "name": "Devil Moon (DMOON) C-moon",
+      "value": 18,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "dmooncmoon.webp"
+    },
+    {
+      "slug": "devils-moon-mih",
+      "name": "Devil Moon (DMOON MIH) MIH",
+      "value": 4,
+      "tier": "A-",
+      "demand": "Below Average",
+      "rarity": "epic",
+      "img": "dmoonmih.webp"
+    },
+    {
+      "slug": "diamondhead-cdr",
+      "name": "Diamondhead CDR",
+      "value": 100,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "diamondheadcdr.webp"
+    },
+    {
+      "slug": "digital-sptw",
+      "name": "Digital Star Platinum (DSPTW) SPTW",
+      "value": 5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "digitalsptw.webp"
+    },
+    {
+      "slug": "diva-down-dd",
+      "name": "Diva Down DD",
+      "value": 175,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "divadowndd.webp"
+    },
+    {
+      "slug": "doodlebop-sw-gb",
+      "name": "Doodlebop (DOODLE) S&W:GB",
+      "value": 30,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "doodlebop.webp"
+    },
+    {
+      "slug": "eldritch-hg",
+      "name": "Eldritch HG",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "eldritchhg.webp"
+    },
+    {
+      "slug": "electric-turkey-cpau",
+      "name": "Electric Turkey (ETAU) CPAU",
+      "value": 32,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "electric_turkey_cpau.webp"
+    },
+    {
+      "slug": "electric-turkey-rhcp",
+      "name": "Electric Turkey (ET) RHCP",
+      "value": 35,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "electric_turkey_rhcp.webp"
+    },
+    {
+      "slug": "elf-pistols-6p",
+      "name": "Elf Pistols 6P",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Common",
+      "img": "elfpistols6p.webp"
+    },
+    {
+      "slug": "elizabeth-cd",
+      "name": "Elizabeth Liones CD",
+      "value": 0.2,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Epic",
+      "img": "elizabethcd.webp"
+    },
+    {
+      "slug": "elizabeth-cdr",
+      "name": "Elizabeth CDR",
+      "value": 0.2,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "elizabeth_cdr.webp"
+    },
+    {
+      "slug": "emperor-6p",
+      "name": "Emperor 6P",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "emperor6p.webp"
+    },
+    {
+      "slug": "emperor-ova-6p",
+      "name": "Emperor Ova 6P",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "emperorova6p.webp"
+    },
+    {
+      "slug": "ender-kc",
+      "name": "King Of End (KC)",
+      "value": 0.2,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "enderkc.webp"
+    },
+    {
+      "slug": "ender-kcr",
+      "name": "King Of End (KCR)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "enderkcr.webp"
+    },
+    {
+      "slug": "enels-pole-bb",
+      "name": "Nonosama Bo (ENEL Pole) BB",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "enelspolebb.webp"
+    },
+    {
+      "slug": "fade-6p",
+      "name": "Glock Fade 6P",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Epic",
+      "img": "fade6p.webp"
+    },
+    {
+      "slug": "fate-anubis",
+      "name": "Kanshou And Bakuya ANUBIS",
+      "value": 0.2,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "fateanubis.webp"
+    },
+    {
+      "slug": "female-kc",
+      "name": "Scarlet Queen Kcr",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "femalekc.webp"
+    },
+    {
+      "slug": "female-kcr",
+      "name": "Scarlet Queen Kc",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "femalekcr.webp"
+    },
+    {
+      "slug": "female-sp",
+      "name": "Star",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "femalesp.webp"
+    },
+    {
+      "slug": "female-sptw",
+      "name": "Star Waifu (SPTW)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "femalesptw.webp"
+    },
+    {
+      "slug": "female-sptw-v2",
+      "name": "Star Waifu: The World (FEM SPTW) SPTW",
+      "value": 3,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "femalesptwv2.webp"
+    },
+    {
+      "slug": "female-th",
+      "name": "Female Hando TH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "femaleth.webp"
+    },
+    {
+      "slug": "festive-free-stf",
+      "name": "Festive Free STF",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "festivefreestf.webp"
+    },
+    {
+      "slug": "festive-sptw",
+      "name": "Festive Platinum (FSPTW) SPTW",
+      "value": 70,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "festivesptw.webp"
+    },
+    {
+      "slug": "festive-tw",
+      "name": "Festive World (FTW) TW",
+      "value": 15,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "festivetw.webp"
+    },
+    {
+      "slug": "festive-twoh",
+      "name": "Festive World (FTWOH) TWOH",
+      "value": 16,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "festivetwoh.webp"
+    },
+    {
+      "slug": "forged-in-hell-mih",
+      "name": "Forged By Hell (FIH) MIH",
+      "value": 9,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "common",
+      "img": "forgedinhellmih.webp"
+    },
+    {
+      "slug": "frieza-cpau",
+      "name": "Golden Frieza CPAU",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "frieza_cpau.webp"
+    },
+    {
+      "slug": "frieza-rhcp",
+      "name": "Golden Frieza RHCP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "freizarhcp.webp"
+    },
+    {
+      "slug": "frost-hg",
+      "name": "Frost HG",
+      "value": 0.2,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "frosthg.webp"
+    },
+    {
+      "slug": "frostbite-kq",
+      "name": "Frostbite (FB) KQ",
+      "value": 57,
+      "tier": "S",
+      "demand": "Good",
+      "rarity": "epic",
+      "img": "frostbitekq.webp"
+    },
+    {
+      "slug": "frostbite-kqbtd",
+      "name": "Frostbite (FB Btd) KQ:BTD",
+      "value": 9,
+      "tier": "A+",
+      "demand": "Above Average",
+      "rarity": "epic",
+      "img": "frostbitebtd.webp"
+    },
+    {
+      "slug": "frozone-wa",
+      "name": "Frozone WA",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "frozone.webp"
+    },
+    {
+      "slug": "fury-nautilodaunt-dd",
+      "name": "Fury Nautilodaunt DD",
+      "value": 15,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "Epic",
+      "img": "fury_nautilodaunt_dd.webp"
+    },
+    {
+      "slug": "ghost-tw",
+      "name": "Ghost World (GTW) TW",
+      "value": 85,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "ghosttw.webp"
+    },
+    {
+      "slug": "ghostface-scr",
+      "name": "Ghostface (GF) SCR",
+      "value": 36,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "ghostfacescr.webp"
+    },
+    {
+      "slug": "gilded-diamond-cdr",
+      "name": "Gilded Diamond CDR",
+      "value": 23,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "gildeddiamondcdr.webp"
+    },
+    {
+      "slug": "glacier-trackstar-wa",
+      "name": "Glacier Trackstar WA",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "glaciertrackstarwa.webp"
+    },
+    {
+      "slug": "glock-6p",
+      "name": "Glock-18 6P",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "glock6p.webp"
+    },
+    {
+      "slug": "gojo-stw",
+      "name": "Go/jo STW",
+      "value": 56,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "gojostw.webp"
+    },
+    {
+      "slug": "goku-black-kcr",
+      "name": "Goku Black (GB) KCR",
+      "value": 15,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "gokublackkcr.webp"
+    },
+    {
+      "slug": "gold-and-wet-sw",
+      "name": "Gold And Wet S&W",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "goldandwetsw.webp"
+    },
+    {
+      "slug": "gold-and-wet-sw-gb",
+      "name": "Gold And Wet S&W:GB",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "goldandwet_sw_gb.webp"
+    },
+    {
+      "slug": "grim-reaper-kcr",
+      "name": "Grim Reaper (GRIM) KCR",
+      "value": 65,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "grimreaperkcr.webp"
+    },
+    {
+      "slug": "grinch-cmoon",
+      "name": "Grinch CMOON",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Horrible",
+      "rarity": "Legendary",
+      "img": "grinchcmoon.webp"
+    },
+    {
+      "slug": "grinch-mih",
+      "name": "Grinch MIH",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Horrible",
+      "rarity": "Legendary",
+      "img": "grinchmih.webp"
+    },
+    {
+      "slug": "grinch-ws",
+      "name": "The Grinch (GRINCH) WS",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "grinchws.webp"
+    },
+    {
+      "slug": "gtwoh",
+      "name": "Ghost World (GTWOH) TWOH",
+      "value": 70,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "gtwoh.webp"
+    },
+    {
+      "slug": "gummy-worm-bb",
+      "name": "Gummy Worm BB",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "gummy_worm_bb.webp"
+    },
+    {
+      "slug": "headhunter-6p",
+      "name": "Headhunter 6P",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "headhunter6p.webp"
+    },
+    {
+      "slug": "heaven-experience-ge",
+      "name": "Heaven Spirit GE",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "heaven_experience.webp"
+    },
+    {
+      "slug": "heaven-ger",
+      "name": "Heaven Spirit GER",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "heavenger.webp"
+    },
+    {
+      "slug": "heavens-act-4-ta4",
+      "name": "Heaven Act 4 (HA4) TA4",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "common",
+      "img": "ha4.webp"
+    },
+    {
+      "slug": "helsing-crossbow-6p",
+      "name": "Helsing Crossbow 6P",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "helsing_crossbow_6p.webp"
+    },
+    {
+      "slug": "hexed-ger",
+      "name": "Hexed GER",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "hger.webp"
+    },
+    {
+      "slug": "hjsptw",
+      "name": "Haunted Jacko (HSPTW) SPTW",
+      "value": 220,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "hjsptw.webp"
+    },
+    {
+      "slug": "holiday-tangle-hp",
+      "name": "Holiday Tangle (HT) HP",
+      "value": 5,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "holidaytangle.webp"
+    },
+    {
+      "slug": "hollow-ace-cream",
+      "name": "Hollow Ace CREAM",
+      "value": 4.5,
+      "tier": "A-",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "hollow_ace_cream.webp"
+    },
+    {
+      "slug": "hollys-sickness-hp",
+      "name": "Holly's Sickness HP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "hollyssicknesshp.webp"
+    },
+    {
+      "slug": "horseman-of-heaven-mih",
+      "name": "Horseman Of Heaven (HOH) MIH",
+      "value": 60,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "hoh.webp"
+    },
+    {
+      "slug": "ice-cpau",
+      "name": "Ice Cold Chilli Pepper Au (CPAU)",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "ice_cpau.webp"
+    },
+    {
+      "slug": "ice-rhcp",
+      "name": "Ice Cold Chilli Pepper (ICE RHCP)",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "icerhcp.webp"
+    },
+    {
+      "slug": "itachi-kcr",
+      "name": "Rogue Ninja (ITACHI) KCR",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "itachikcr.webp"
+    },
+    {
+      "slug": "jack-sp",
+      "name": "Jack-o-platinum (JSP) SP",
+      "value": 21,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "epic",
+      "img": "jacksp.webp"
+    },
+    {
+      "slug": "jack-sptw",
+      "name": "Jack-o-platinum (JSPTW) SPTW",
+      "value": 20,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "jacksptw.webp"
+    },
+    {
+      "slug": "jade-peace-cd",
+      "name": "Jade Peace CD",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Uncommon",
+      "img": "jadepeacecd.webp"
+    },
+    {
+      "slug": "jade-peace-cdr",
+      "name": "Jade Peace CDR",
+      "value": 0.2,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Common",
+      "img": "jadepeacecdr.webp"
+    },
+    {
+      "slug": "jade-serenity-cdr",
+      "name": "Jade Serenity CDR",
+      "value": 18,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "jadeserenitycdr.webp"
+    },
+    {
+      "slug": "jaguar-sp",
+      "name": "Jaguar SP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "jaguarsp.webp"
+    },
+    {
+      "slug": "jaguar-sptw",
+      "name": "Jaguar SPTW",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "jaguarsptw.webp"
+    },
+    {
+      "slug": "jester-kc",
+      "name": "Jester Crimson (JKC) KC",
+      "value": 5,
+      "tier": "A-",
+      "demand": "Below Average",
+      "rarity": "uncommon",
+      "img": "jesterkc.webp"
+    },
+    {
+      "slug": "jester-kcr",
+      "name": "Jester Crimson (JKCR) KCR",
+      "value": 3,
+      "tier": "A-",
+      "demand": "Below Average",
+      "rarity": "uncommon",
+      "img": "jesterkcr.webp"
+    },
+    {
+      "slug": "joes-pride-anubis",
+      "name": "Joe's Pride (JP) ANUBIS",
+      "value": 34,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "joespride.webp"
+    },
+    {
+      "slug": "kikoku-anubis",
+      "name": "Kikoku ANUBIS",
+      "value": 0.8,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "kikokuanubis.webp"
+    },
+    {
+      "slug": "killer-reveal-kq",
+      "name": "Killer Reveal KQ",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "killerrevealkq.webp"
+    },
+    {
+      "slug": "killer-reveal-kqbtd",
+      "name": "Killer Reveal KQ:BTD",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "killerrevealkqbtd.webp"
+    },
+    {
+      "slug": "killua-cpau",
+      "name": "Killua CPAU",
+      "value": 32,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "killua.webp"
+    },
+    {
+      "slug": "korra-wr",
+      "name": "Korra WR",
+      "value": 54,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "korra.webp"
+    },
+    {
+      "slug": "krampus-kcr",
+      "name": "King Crampus (KRAMPUS) KCR",
+      "value": 4,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "krampuskcr.webp"
+    },
+    {
+      "slug": "lightbringer-twoh",
+      "name": "Lightbringer (LB) TWOH",
+      "value": 31,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "lightbringertwoh.webp"
+    },
+    {
+      "slug": "linked-sword-anubis",
+      "name": "Linked Sword ANUBIS",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "linkedswordanubis.webp"
+    },
+    {
+      "slug": "luffy-sp",
+      "name": "Luffy Gear 4 (LUFFY) SP",
+      "value": 1.5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "luffysp.webp"
+    },
+    {
+      "slug": "luffy-sptw",
+      "name": "Luffy SPTW",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "luffysptw.webp"
+    },
+    {
+      "slug": "made-in-christmas-future-mih",
+      "name": "Made In Christmas Future (MICF) MIH",
+      "value": 71,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "micf.webp"
+    },
+    {
+      "slug": "made-in-pibble-mih",
+      "name": "Made In Pibble (MIP) MIH",
+      "value": 15,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "uncommon",
+      "img": "madeinpibblemih.webp"
+    },
+    {
+      "slug": "magellan-ph",
+      "name": "Magellan PH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "magellanph.webp"
+    },
+    {
+      "slug": "manga-dd",
+      "name": "Manga DD",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "mangadd.webp"
+    },
+    {
+      "slug": "manga-wr",
+      "name": "Manga WR",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "mangawr.webp"
+    },
+    {
+      "slug": "mecha-diamond-cdr",
+      "name": "Mecha Diamond CDR",
+      "value": 210,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "Epic",
+      "img": "mechadiamondcdr.webp"
+    },
+    {
+      "slug": "megumin-kq",
+      "name": "Megumin KQ",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "meguminkq.webp"
+    },
+    {
+      "slug": "megumin-kqbtd",
+      "name": "Megumin KQ:BTD",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "megumin_kqbtd.webp"
+    },
+    {
+      "slug": "mermaid-dd",
+      "name": "Mermaid DD",
+      "value": 4,
+      "tier": "A-",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "mermaiddd.webp"
+    },
+    {
+      "slug": "merry-and-sweet-sw",
+      "name": "Merry & Sweet (MERRY S&W) S&W",
+      "value": 2.5,
+      "tier": "A-",
+      "demand": "Bad",
+      "rarity": "epic",
+      "img": "merryandsweet_sw.webp"
+    },
+    {
+      "slug": "merry-and-sweet-sw-gb",
+      "name": "Merry & Sweet (MERRY S&W:GB) S&W:GB",
+      "value": 2.5,
+      "tier": "A-",
+      "demand": "Bad",
+      "rarity": "epic",
+      "img": "merryandsweet_sw_gb.webp"
+    },
+    {
+      "slug": "mintsnake-cmoon",
+      "name": "Mintsnake CMOON",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "mintsnakecmoon.webp"
+    },
+    {
+      "slug": "mintsnake-mih",
+      "name": "Mintsnake MIH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "mintsnakemih.webp"
+    },
+    {
+      "slug": "mintsnake-ws",
+      "name": "Mintsnake WS",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "mintsnakews.webp"
+    },
+    {
+      "slug": "mirage-of-phantoms-twoh",
+      "name": "Mirage Of Phantoms (MOP) TWOH",
+      "value": 110,
+      "tier": "S",
+      "demand": "Good",
+      "rarity": "Epic",
+      "img": "mop.webp"
+    },
+    {
+      "slug": "misaka-cpau",
+      "name": "Misaka Mikoto CPAU",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Epic",
+      "img": "misaka_cpau.webp"
+    },
+    {
+      "slug": "misaka-rhcp",
+      "name": "Misaka Mikoto RHCP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Epic",
+      "img": "misaka.webp"
+    },
+    {
+      "slug": "mocp-cmoon",
+      "name": "Moon Of Christmas Present (MOCP) CMOON",
+      "value": 2.5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "Common",
+      "img": "mocpcmoon.webp"
+    },
+    {
+      "slug": "mocp-mih",
+      "name": "Moon Of Christmas Past (MOCP) MIH",
+      "value": 0.2,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Common",
+      "img": "mocpmih.webp"
+    },
+    {
+      "slug": "molten-scr",
+      "name": "Molted Chariot (MOLTED) SCR",
+      "value": 13,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "uncommon",
+      "img": "moltenscr.webp"
+    },
+    {
+      "slug": "mr-joestar-mp",
+      "name": "Mr Joestar MP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Common",
+      "img": "mrjoestarmp.webp"
+    },
+    {
+      "slug": "mr-jukes-angel-mih",
+      "name": "Mr Jukes Angel (MJA) MIH",
+      "value": 11,
+      "tier": "A+",
+      "demand": "Above Average",
+      "rarity": "legendary",
+      "img": "mja.webp"
+    },
+    {
+      "slug": "mroh",
+      "name": "Magician Red Over Heaven Mroh",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "mroh.webp"
+    },
+    {
+      "slug": "ms-aerosmith",
+      "name": "Ms AEROSMITH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "msaerosmith.webp"
+    },
+    {
+      "slug": "muffet-hg",
+      "name": "Muffet HG",
+      "value": 2.5,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "epic",
+      "img": "muffethg.webp"
+    },
+    {
+      "slug": "mustard-sp",
+      "name": "Gold SP",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "mustardsp.webp"
+    },
+    {
+      "slug": "mustard-sptw",
+      "name": "Gold SPTW",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "mustardsptw.webp"
+    },
+    {
+      "slug": "nah-id-win-stw",
+      "name": "Nah, I'd Win (NIW) STW",
+      "value": 48,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "nahidwinstw.webp"
+    },
+    {
+      "slug": "naruto-d4c",
+      "name": "Hidden Leaf Hero (NARUTO) D4C",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "narutod4c.webp"
+    },
+    {
+      "slug": "naruto-d4clt",
+      "name": "Hidden Leaf Hero (NARUTO) D4C:LT",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "narutod4clt.webp"
+    },
+    {
+      "slug": "nautilodant-dd",
+      "name": "Nautilodant DD",
+      "value": 10,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "nautilodantdd.webp"
+    },
+    {
+      "slug": "necoarc-d4clt",
+      "name": "Neco Arc (NECO) D4C:LT",
+      "value": 30,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "necoarcd4clt.webp"
+    },
+    {
+      "slug": "neo-tw",
+      "name": "The World 2",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "neotw.webp"
+    },
+    {
+      "slug": "neo-twau",
+      "name": "Neo TWAU",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "neotwau.webp"
+    },
+    {
+      "slug": "neo-twoh",
+      "name": "The World 2 (TW2OH) TWOH",
+      "value": 1.5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "common",
+      "img": "neotwoh.webp"
+    },
+    {
+      "slug": "neon-ascension-cd",
+      "name": "Neon Ascension Diamond (NEON) CD",
+      "value": 4.5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "neonascensioncd.webp"
+    },
+    {
+      "slug": "neon-ascension-cdr",
+      "name": "Neon Ascension CDR",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "Common",
+      "img": "neonascensioncdr.webp"
+    },
+    {
+      "slug": "nerf-gun-6p",
+      "name": "Nerf Gun 6P",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "nerfgun6p.webp"
+    },
+    {
+      "slug": "nether-report-wr",
+      "name": "NETHER REPORT WR",
+      "value": 90,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "nether_report_wr.webp"
+    },
+    {
+      "slug": "nexus-kc",
+      "name": "Vexus Crimson (VKC) KC",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "uncommon",
+      "img": "nexuskc.webp"
+    },
+    {
+      "slug": "nexus-kcr",
+      "name": "Vexus Crimson (VKCR) KCR",
+      "value": 6,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "epic",
+      "img": "nexuskcr.webp"
+    },
+    {
+      "slug": "nocturne-cream",
+      "name": "Nocturne CREAM",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "nocturne.webp"
+    },
+    {
+      "slug": "noob-twoh",
+      "name": "The Noob Over Heaven (NOOB) TWOH",
+      "value": 6,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "common",
+      "img": "noobtwoh.webp"
+    },
+    {
+      "slug": "nutcracker-sf",
+      "name": "The Big Nut (NUTCRACKER) SF",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "epic",
+      "img": "nutcrackersf.webp"
+    },
+    {
+      "slug": "o5-keycard-mp",
+      "name": "O5 Keycard MP",
+      "value": 13,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "o5_keycard_mp.webp"
+    },
+    {
+      "slug": "one-above-all-mih",
+      "name": "One Above All (OAA) MIH",
+      "value": 3,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "oneaboveall.webp"
+    },
+    {
+      "slug": "orasmith-aerosmith",
+      "name": "Cursed Aero Platinum (ORASMITH) AEROSMITH",
+      "value": 6,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "orasmithaerosmith.webp"
+    },
+    {
+      "slug": "oreo-kc",
+      "name": "Manga King Crimson (OREO KC)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "oreokc.webp"
+    },
+    {
+      "slug": "oreo-kcr",
+      "name": "Manga King Crimson Requiem (OREO KCR)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "oreokcr.webp"
+    },
+    {
+      "slug": "ova-scr",
+      "name": "Ova SCR",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "scrova.webp"
+    },
+    {
+      "slug": "ova-sp",
+      "name": "Star Platinum Ova (SP Ova)",
+      "value": 0.5,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Uncommon",
+      "img": "ovasp.webp"
+    },
+    {
+      "slug": "ova-sptw",
+      "name": "Ova SPTW",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "ovasptw.webp"
+    },
+    {
+      "slug": "ova-tw",
+      "name": "The World Ova (OVA TW)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "ovatw.webp"
+    },
+    {
+      "slug": "overseer-cd",
+      "name": "Crazy Overseer (OCD) CD",
+      "value": 50,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "overseercd.webp"
+    },
+    {
+      "slug": "overseer-cdr",
+      "name": "Overseer CDR",
+      "value": 50,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Common",
+      "img": "overseer_cdr.webp"
+    },
+    {
+      "slug": "overseer-requiem-cdr",
+      "name": "Overseer Requiem CDR",
+      "value": 850,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "overseer_requiem_cdr.webp"
+    },
+    {
+      "slug": "pekin-mp",
+      "name": "Mr. Pekin (PEKIN) MP",
+      "value": 9,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "pekin.webp"
+    },
+    {
+      "slug": "peppermint-kc",
+      "name": "King Peppermint (PEP KC) KC",
+      "value": 3,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "peppermintkc.webp"
+    },
+    {
+      "slug": "peppermint-kcr",
+      "name": "King Peppermint (PEP KCR) KCR",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Below Average",
+      "rarity": "epic",
+      "img": "pepkcr.webp"
+    },
+    {
+      "slug": "pilgrim-platinum-sp",
+      "name": "Pilgrim Platinum SP",
+      "value": 55,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "pilgrim_platinum_sp.webp"
+    },
+    {
+      "slug": "pilgrim-platinum-sptw",
+      "name": "Pilgrim Platinum SPTW",
+      "value": 32,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "pilgrim_platinum_sptw.webp"
+    },
+    {
+      "slug": "pillage-and-plunder-sw",
+      "name": "Pillage And Plunder S&W",
+      "value": 10,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "pillage_and_plunder_sw.webp"
+    },
+    {
+      "slug": "pillage-and-plunder-sw-gb",
+      "name": "PILLAGE AND PLUNDER S&W:GB",
+      "value": 10,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "pillage_and_plunder_sw_gb.webp"
+    },
+    {
+      "slug": "pinky-fingers-sf",
+      "name": "Pinky Fingers SF",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "pinkysf.webp"
+    },
+    {
+      "slug": "plague-doctor-cpau",
+      "name": "Plague Doctor CPAU",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "plaguedoctorcpau.webp"
+    },
+    {
+      "slug": "polar-president-mp",
+      "name": "Polar President (POLAR) MP",
+      "value": 7.5,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "polarpresidentmp.webp"
+    },
+    {
+      "slug": "pumpkin-patch-stf",
+      "name": "Pumpkin Patch (PPSF) STF",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "uncommon",
+      "img": "pumpkinpatchstf.webp"
+    },
+    {
+      "slug": "purple-hg",
+      "name": "Purple HG",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "purplehg.webp"
+    },
+    {
+      "slug": "pyro-mr",
+      "name": "Pyro MR",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "epic",
+      "img": "pyro.webp"
+    },
+    {
+      "slug": "red-cpau",
+      "name": "Actually Red Hot Chilli Pepper Au (ARHCPAU)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "red_cpau.webp"
+    },
+    {
+      "slug": "red-rhcp",
+      "name": "Actually Red Hot Chilli Pepper (ARHCP)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "redrhcp.webp"
+    },
+    {
+      "slug": "retro-sm",
+      "name": "Retro Scary Monsters The World (RSMTW)",
+      "value": 0.2,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "retrosm.webp"
+    },
+    {
+      "slug": "retro-twoh",
+      "name": "Retro The World (RTWOH) TWOH",
+      "value": 33,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "rtwoh.webp"
+    },
+    {
+      "slug": "revenant-diamond-cdr",
+      "name": "Revenant Diamond CDR",
+      "value": 705,
+      "tier": "S",
+      "demand": "Good",
+      "rarity": "Epic",
+      "img": "revenant_diamond_cdr.webp"
+    },
+    {
+      "slug": "reverse-sm",
+      "name": "Reverse SM",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "reversesm.webp"
+    },
+    {
+      "slug": "roasted-turkey-mr",
+      "name": "Roasted Turkey (RT) MR",
+      "value": 60,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "Epic",
+      "img": "roasted_turkey_mr.webp"
+    },
+    {
+      "slug": "sailor-sw",
+      "name": "Sailor S&w:gb",
+      "value": 13,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "sailorsw.webp"
+    },
+    {
+      "slug": "sakura-cd",
+      "name": "Sakura CD",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Epic",
+      "img": "sakura.webp"
+    },
+    {
+      "slug": "sakura-cdr",
+      "name": "Sakura CDR",
+      "value": 0.1,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "sakuracdr.webp"
+    },
+    {
+      "slug": "sao-anubis",
+      "name": "Elucidator And Dark Repulsor Sao ANUBIS",
+      "value": 0.8,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "sao.webp"
+    },
+    {
+      "slug": "sc-ova",
+      "name": "SC Ova",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "sc-ova.webp"
+    },
+    {
+      "slug": "scarecrow-scr",
+      "name": "Scarecrow SCR",
+      "value": 210,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "Epic",
+      "img": "scarecrow_scr.webp"
+    },
+    {
+      "slug": "scary-world-twau",
+      "name": "SCARY WORLD TWAU",
+      "value": 50,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "scary_world_twau.webp"
+    },
+    {
+      "slug": "scp-049-kqbtd",
+      "name": "Scp-049 Kqbtd",
+      "value": 17,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "scp049kqbtd.webp"
+    },
+    {
+      "slug": "scp-106-dd",
+      "name": "Scp 106 DD",
+      "value": 215,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "scp_106_dd.webp"
+    },
+    {
+      "slug": "scp-2521-stf",
+      "name": "●●|●●●●●|●●|● (SCP-2521) STF",
+      "value": 8,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "scp2521stf.webp"
+    },
+    {
+      "slug": "shadow-kq",
+      "name": "Shadow KQ",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "shadowkq.webp"
+    },
+    {
+      "slug": "shadow-kqbtd",
+      "name": "Shadow KQ:BTD",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "shadowkqbtd.webp"
+    },
+    {
+      "slug": "shadow-the-world-stw",
+      "name": "Shadow The World (STW STW) STW",
+      "value": 100,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "stwstw.webp"
+    },
+    {
+      "slug": "shadow-the-world-tw",
+      "name": "Shadow The World (STW TW) TW",
+      "value": 110,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "epic",
+      "img": "stwtw.webp"
+    },
+    {
+      "slug": "shanks-scr",
+      "name": "Shanks SCR",
+      "value": 14,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "shanksscr.webp"
+    },
+    {
+      "slug": "sheared-snow-golem-mr",
+      "name": "Sheared Snow Golem MR",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Epic",
+      "img": "shearedsnowgolemmr.webp"
+    },
+    {
+      "slug": "silver-mp",
+      "name": "Old Mr President (MR.P)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "silvermp.webp"
+    },
+    {
+      "slug": "smelter-chariot-sc",
+      "name": "Smelter Chariot SC",
+      "value": 9,
+      "tier": "A+",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "smelter_chariot_sc.webp"
+    },
+    {
+      "slug": "smelter-chariot-scr",
+      "name": "Smelter Chariot SCR",
+      "value": 12,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "Uncommon",
+      "img": "smelter_chariot_scr.webp"
+    },
+    {
+      "slug": "snow-golem-mr",
+      "name": "Snow Golem MR",
+      "value": 0.7,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Epic",
+      "img": "snowgolemmr.webp"
+    },
+    {
+      "slug": "socp-cmoon",
+      "name": "Snake Of Christmas Past (SOCP) CMOON",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "socp_cmoon.webp"
+    },
+    {
+      "slug": "socp-mih",
+      "name": "Snake Of Christmas Past (SOCP) MIH",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "socpmih.webp"
+    },
+    {
+      "slug": "socp-ws",
+      "name": "Snake Of Christmas Past (SOCP) WS",
+      "value": 12,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "socpws.webp"
+    },
+    {
+      "slug": "soft-and-starry-sw",
+      "name": "Soft & Starry (STARRY S&W) S&W",
+      "value": 1.5,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "uncommon",
+      "img": "soft_and_starry.webp"
+    },
+    {
+      "slug": "soft-and-starry-sw-gb",
+      "name": "Soft & Starry (STARRY S&W:GB) S&W:GB",
+      "value": 1.5,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "uncommon",
+      "img": "softandstarry_sw_gb.webp"
+    },
+    {
+      "slug": "sorcerers-red-mr",
+      "name": "Sorcerers Red MR",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "sorcerersredmr.webp"
+    },
+    {
+      "slug": "spearmint-sc",
+      "name": "Spearmint Chariot (SPEARMINT) SC",
+      "value": 2.5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "spearmint_sc.webp"
+    },
+    {
+      "slug": "spearmint-scr",
+      "name": "Spearmint Chariot (SPEARMINT SCR) SCR",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Bad",
+      "rarity": "epic",
+      "img": "spearmintscr.webp"
+    },
+    {
+      "slug": "spiderman-stf",
+      "name": "Spiderman STF",
+      "value": 0,
+      "tier": "F",
+      "demand": "Above Average",
+      "rarity": "Epic",
+      "img": "spidermanstf.webp"
+    },
+    {
+      "slug": "spirit-bomb-anubis",
+      "name": "Spirit Bomb Sword (SBS) ANUBIS",
+      "value": 15,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "spiritbomb.webp"
+    },
+    {
+      "slug": "spongebob-sw",
+      "name": "Spunchbob S&W (SPONGEBOB S&W)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "spongebob.webp"
+    },
+    {
+      "slug": "spongebob-sw-gb",
+      "name": "Spunch Bob G:b (SPONGEBOB G:b)",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Legendary",
+      "img": "spongebob_sw_gb.webp"
+    },
+    {
+      "slug": "squidward-hg",
+      "name": "Mr. Tentacles (SQUID) HG",
+      "value": 9,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "squidwardhg.webp"
+    },
+    {
+      "slug": "star-striped-mr",
+      "name": "Star Striped MR",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "starstripedmr.webp"
+    },
+    {
+      "slug": "stone-ocean-sp",
+      "name": "Star Platinum:stone Ocean Sp:so",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "stoneoceansp.webp"
+    },
+    {
+      "slug": "stone-platinum-stf",
+      "name": "Stone Platinum STF",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "stoneplatinumstf.webp"
+    },
+    {
+      "slug": "stormy-wr",
+      "name": "Stormy WR",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Below Average",
+      "rarity": "uncommon",
+      "img": "stormywr.webp"
+    },
+    {
+      "slug": "stwoh",
+      "name": "Shadow The World (STWOH) TWOH",
+      "value": 37,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "stwoh.webp"
+    },
+    {
+      "slug": "sukuna-kcr",
+      "name": "Sukuna KCR",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "sukuna.webp"
+    },
+    {
+      "slug": "sumo-sp",
+      "name": "Sumo Platinum (SUMO Sptw) Sptw",
+      "value": 5.5,
+      "tier": "A+",
+      "demand": "Bad",
+      "rarity": "uncommon",
+      "img": "sumosp.webp"
+    },
+    {
+      "slug": "sumo-sptw",
+      "name": "Sumo Platinum (SUMO Sp) Sp",
+      "value": 6,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "sumosptw.webp"
+    },
+    {
+      "slug": "sumo-tw",
+      "name": "Sumo World (SUMO TW) TW",
+      "value": 5,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "uncommon",
+      "img": "sumotw.webp"
+    },
+    {
+      "slug": "sumo-twoh",
+      "name": "Sumo World (SUMO TWOH) TWOH",
+      "value": 10,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "sumotwoh.webp"
+    },
+    {
+      "slug": "takoizu-dragon-bb",
+      "name": "Takoizu Dragon BB",
+      "value": 0.8,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "takoizu_dragon_bb.webp"
+    },
+    {
+      "slug": "thanos-th",
+      "name": "Thanos TH",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Horrible",
+      "rarity": "legendary",
+      "img": "thanosth.webp"
+    },
+    {
+      "slug": "the-bunny-devil-scr",
+      "name": "The Bunny Devil (BUNNY) SCR",
+      "value": 250,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "makima.webp"
+    },
+    {
+      "slug": "the-doorman-mp",
+      "name": "The Doorman MP",
+      "value": 38,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "the_doorman_mp.webp"
+    },
+    {
+      "slug": "the-gifter-th",
+      "name": "The Gifter (GIFTER) TH",
+      "value": 2.5,
+      "tier": "A-",
+      "demand": "Bad",
+      "rarity": "Epic",
+      "img": "thegifterth.webp"
+    },
+    {
+      "slug": "the-waifu-twau",
+      "name": "The Waifu Alternate Universe",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "thewaifutwau.webp"
+    },
+    {
+      "slug": "the-waifu-v2-tw",
+      "name": "The Waifu V2 (V2) TW",
+      "value": 8,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "epic",
+      "img": "v2_tw.webp"
+    },
+    {
+      "slug": "the-worlds-greatest-high-tw",
+      "name": "The World Greatest High (TWGH) TW",
+      "value": 2.5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "twgh.webp"
+    },
+    {
+      "slug": "the-worlds-greatest-high-twoh",
+      "name": "The World Greatest High (TWGHOH) TWOH",
+      "value": 4,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "twghtwoh.webp"
+    },
+    {
+      "slug": "tomb-crypt-ta4",
+      "name": "Tomb Crypt Tusk (TCT) TA4",
+      "value": 51,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "tombcryptta4.webp"
+    },
+    {
+      "slug": "toy-sf",
+      "name": "Toy SF",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "toysf.webp"
+    },
+    {
+      "slug": "train-to-hell-d4clt",
+      "name": "Train To Hell (TTH) D4C:LT",
+      "value": 2,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "traintohelld4clt.webp"
+    },
+    {
+      "slug": "triangle-guard-d4c",
+      "name": "Triangle Guard D4C",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "triangleguard4c.webp"
+    },
+    {
+      "slug": "triangle-guard-d4clt",
+      "name": "Triangle Guard D4C:LT",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "triangle_guard_d4clt.webp"
+    },
+    {
+      "slug": "tsunade-cd",
+      "name": "Tsunade CD",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "tsunadecd.webp"
+    },
+    {
+      "slug": "tsunade-cdr",
+      "name": "Tsunade CDR",
+      "value": 0.1,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "tsunadecdr.webp"
+    },
+    {
+      "slug": "tusk-act-5-ta4",
+      "name": "Golden Retribution (TA5) TA4",
+      "value": 11,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "ta5ta4.webp"
+    },
+    {
+      "slug": "tw-sm",
+      "name": "Scary Monsters The World Smtw",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "twsm.webp"
+    },
+    {
+      "slug": "twau-sm",
+      "name": "SM The World Alternate (SMTWAU) SM",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "twausm.webp"
+    },
+    {
+      "slug": "twauoh-twau",
+      "name": "TWAU Over Heaven (TWAUOH) TWAU",
+      "value": 13,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "common",
+      "img": "twauoh.webp"
+    },
+    {
+      "slug": "twohova-twoh",
+      "name": "Ova The World (TWOH Ova) TWOH",
+      "value": 1.5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "ovatwoh.webp"
+    },
+    {
+      "slug": "twuh-tw",
+      "name": "YBA",
+      "value": 0,
+      "tier": "",
+      "demand": "Horrible",
+      "rarity": "???",
+      "img": "twuh_tw.webp"
+    },
+    {
+      "slug": "twuh-twoh",
+      "name": "The World Under Hell (TWUH) TWOH",
+      "value": 20,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "twuh.webp"
+    },
+    {
+      "slug": "tyrant-kc",
+      "name": "Tyrant Crimson (TKC) KC",
+      "value": 15,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "epic",
+      "img": "tyrantkc.webp"
+    },
+    {
+      "slug": "tyrant-kcr",
+      "name": "Tyrant Crimson (TKCR) KCR",
+      "value": 14,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "tyrantkcr.webp"
+    },
+    {
+      "slug": "uber-spy-sc",
+      "name": "Uber Spy SC",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "uberspysc.webp"
+    },
+    {
+      "slug": "uber-spy-scr",
+      "name": "Uber Spy SCR",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Uncommon",
+      "img": "uberspyscr.webp"
+    },
+    {
+      "slug": "ultimate-twau",
+      "name": "Ultimate TWAU",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Common",
+      "img": "theworldultimatetwau.webp"
+    },
+    {
+      "slug": "undead-mr",
+      "name": "Undead Flare",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Uncommon",
+      "img": "undeadmr.webp"
+    },
+    {
+      "slug": "undead-th",
+      "name": "Undead Hand TH",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "undeadth.webp"
+    },
+    {
+      "slug": "v1-tw",
+      "name": "The Waifu (V1) TW",
+      "value": 245,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "EPIC",
+      "img": "v1tw.webp"
+    },
+    {
+      "slug": "v1-twoh",
+      "name": "The Waifu (V1OH) TWOH",
+      "value": 110,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "epic",
+      "img": "v1twoh.webp"
+    },
+    {
+      "slug": "v2-twoh",
+      "name": "The Waifu V2 (V2OH) TWOH",
+      "value": 10,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "v2twoh.webp"
+    },
+    {
+      "slug": "v3-twoh",
+      "name": "The Waifu Over Heaven (V3) TWOH",
+      "value": 165,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "legendary",
+      "img": "v3.webp"
+    },
+    {
+      "slug": "v4-stw",
+      "name": "Shadow (V4) STW",
+      "value": 160,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "epic",
+      "img": "v4stw.webp"
+    },
+    {
+      "slug": "vanilla-ice-cream",
+      "name": "Vanilla Ice CREAM",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "vanillaicecream.webp"
+    },
+    {
+      "slug": "vela-nova-cmoon",
+      "name": "Vela Nova CMOON",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "velanova.webp"
+    },
+    {
+      "slug": "vela-nova-mih",
+      "name": "Vela Nova MIH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Epic",
+      "img": "velanovamih.webp"
+    },
+    {
+      "slug": "venom-stf",
+      "name": "Venom STF",
+      "value": 0,
+      "tier": "F",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "venomstf.webp"
+    },
+    {
+      "slug": "virus-vessel-ph",
+      "name": "Virus Vessel PH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "virusvesselph.webp"
+    },
+    {
+      "slug": "volcanic-diamond-cdr",
+      "name": "Volcanic Diamond CDR",
+      "value": 19,
+      "tier": "S",
+      "demand": "Bad",
+      "rarity": "Common",
+      "img": "volcanicdiamondcdr.webp"
+    },
+    {
+      "slug": "volcanic-ger",
+      "name": "Volcanic GER",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "vger.webp"
+    },
+    {
+      "slug": "warhammer-wa",
+      "name": "Warhammer Titan WA",
+      "value": 0.1,
+      "tier": "B",
+      "demand": "Horrible",
+      "rarity": "Legendary",
+      "img": "warhammer_wa.webp"
+    },
+    {
+      "slug": "weather-reporter-wr",
+      "name": "Weather Reporter WR",
+      "value": 8,
+      "tier": "A+",
+      "demand": "Average",
+      "rarity": "epic",
+      "img": "weather_reporter.webp"
+    },
+    {
+      "slug": "weather-snake-wr",
+      "name": "Weathersnake WR",
+      "value": 2.5,
+      "tier": "A-",
+      "demand": "Average",
+      "rarity": "uncommon",
+      "img": "weathersnake.webp"
+    },
+    {
+      "slug": "wendigo-ta4",
+      "name": "Wendigo (WENDI) TA4",
+      "value": 305,
+      "tier": "S",
+      "demand": "Good",
+      "rarity": "Legendary",
+      "img": "wendigota4.webp"
+    },
+    {
+      "slug": "whisper-6p",
+      "name": "Whisper 6P",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Above Average",
+      "rarity": "Legendary",
+      "img": "whisper.webp"
+    },
+    {
+      "slug": "wispy-scr",
+      "name": "Ghost Chariot Requiem (WISPY)",
+      "value": 0.9,
+      "tier": "B",
+      "demand": "Below Average",
+      "rarity": "Common",
+      "img": "wispyscr.webp"
+    },
+    {
+      "slug": "wispy-willow-ger",
+      "name": "Wispy Willow GER",
+      "value": 40,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "Epic",
+      "img": "wispy_willow_ger.webp"
+    },
+    {
+      "slug": "xenoraptor-sm",
+      "name": "XENORAPTOR SM",
+      "value": 540,
+      "tier": "S",
+      "demand": "Good",
+      "rarity": "Legendary",
+      "img": "xenoraptor_sm.webp"
+    },
+    {
+      "slug": "yellow-hg",
+      "name": "Yellow HG",
+      "value": 0,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Common",
+      "img": "yellowhg.webp"
+    },
+    {
+      "slug": "yuji-sf",
+      "name": "Itadori Yuji SF",
+      "value": 0.1,
+      "tier": "F",
+      "demand": "Horrible",
+      "rarity": "Legendary",
+      "img": "yujisf.webp"
+    },
+    {
+      "slug": "yuki-cmoon",
+      "name": "Yuki Tsukumo (YUKI) C-moon",
+      "value": 7,
+      "tier": "A+",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "yukicmoon.webp"
+    },
+    {
+      "slug": "yuki-mih",
+      "name": "Yuki Tsukumo (YUKI MIH) MIH",
+      "value": 3.5,
+      "tier": "A-",
+      "demand": "Bad",
+      "rarity": "Legendary",
+      "img": "yukimih.webp"
+    },
+    {
+      "slug": "zamasu-twoh",
+      "name": "Fused Zamasu (ZAM) TWOH",
+      "value": 120,
+      "tier": "S",
+      "demand": "Above Average",
+      "rarity": "legendary",
+      "img": "zamasutwoh.webp"
+    },
+    {
+      "slug": "zenitsu-cpau",
+      "name": "Zenitsu (ZEN) CPAU",
+      "value": 30,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "legendary",
+      "img": "zenitsu.webp"
+    },
+    {
+      "slug": "zeus-gow-wr",
+      "name": "Zeus Gow (ZGOW) WR",
+      "value": 55,
+      "tier": "S",
+      "demand": "Average",
+      "rarity": "legendary",
+      "img": "zeusgowwr.webp"
+    },
+    {
+      "slug": "zeusop-wr",
+      "name": "Zeus Op (ZOP) WR",
+      "value": 34,
+      "tier": "S",
+      "demand": "Below Average",
+      "rarity": "epic",
+      "img": "zeus.webp"
+    }
+  ]
+}
