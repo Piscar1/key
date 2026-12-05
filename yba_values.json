@@ -266,7 +266,7 @@
     {
       "slug": "bondrewd-dd",
       "name": "Bondrewd DD",
-      "value": 100,
+      "value": 83,
       "tier": "S",
       "demand": "Bad",
       "rarity": "Legendary",
@@ -581,9 +581,9 @@
     {
       "slug": "dark-determination-ta4",
       "name": "Dark Determination (DDT) TA4",
-      "value": 35,
+      "value": 41,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Above Average",
       "rarity": "epic",
       "img": "darkdeterminationta4.webp"
     },
@@ -690,7 +690,7 @@
       "slug": "devils-moon-cmoon",
       "name": "Devil Moon (DMOON) C-moon",
       "value": 18,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Average",
       "rarity": "epic",
       "img": "dmooncmoon.webp"
@@ -752,9 +752,9 @@
     {
       "slug": "electric-turkey-cpau",
       "name": "Electric Turkey (ETAU) CPAU",
-      "value": 32,
+      "value": 29,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "electric_turkey_cpau.webp"
     },
@@ -763,7 +763,7 @@
       "name": "Electric Turkey (ET) RHCP",
       "value": 35,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "electric_turkey_rhcp.webp"
     },
@@ -933,7 +933,7 @@
       "slug": "festive-tw",
       "name": "Festive World (FTW) TW",
       "value": 15,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Average",
       "rarity": "epic",
       "img": "festivetw.webp"
@@ -942,7 +942,7 @@
       "slug": "festive-twoh",
       "name": "Festive World (FTWOH) TWOH",
       "value": 16,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Average",
       "rarity": "epic",
       "img": "festivetwoh.webp"
@@ -1014,7 +1014,7 @@
       "slug": "fury-nautilodaunt-dd",
       "name": "Fury Nautilodaunt DD",
       "value": 15,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Bad",
       "rarity": "Epic",
       "img": "fury_nautilodaunt_dd.webp"
@@ -1041,7 +1041,7 @@
       "slug": "gilded-diamond-cdr",
       "name": "Gilded Diamond CDR",
       "value": 23,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Bad",
       "rarity": "Uncommon",
       "img": "gildeddiamondcdr.webp"
@@ -1077,7 +1077,7 @@
       "slug": "goku-black-kcr",
       "name": "Goku Black (GB) KCR",
       "value": 15,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Average",
       "rarity": "epic",
       "img": "gokublackkcr.webp"
@@ -1221,7 +1221,7 @@
       "slug": "holiday-tangle-hp",
       "name": "Holiday Tangle (HT) HP",
       "value": 5,
-      "tier": "A+",
+      "tier": "A-",
       "demand": "Average",
       "rarity": "epic",
       "img": "holidaytangle.webp"
@@ -1284,7 +1284,7 @@
       "slug": "jack-sp",
       "name": "Jack-o-platinum (JSP) SP",
       "value": 21,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Below Average",
       "rarity": "epic",
       "img": "jacksp.webp"
@@ -1293,7 +1293,7 @@
       "slug": "jack-sptw",
       "name": "Jack-o-platinum (JSPTW) SPTW",
       "value": 20,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Average",
       "rarity": "epic",
       "img": "jacksptw.webp"
@@ -1320,7 +1320,7 @@
       "slug": "jade-serenity-cdr",
       "name": "Jade Serenity CDR",
       "value": 18,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Below Average",
       "rarity": "Common",
       "img": "jadeserenitycdr.webp"
@@ -1473,7 +1473,7 @@
       "slug": "made-in-pibble-mih",
       "name": "Made In Pibble (MIP) MIH",
       "value": 15,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Bad",
       "rarity": "uncommon",
       "img": "madeinpibblemih.webp"
@@ -1591,7 +1591,7 @@
       "name": "Mirage Of Phantoms (MOP) TWOH",
       "value": 110,
       "tier": "S",
-      "demand": "Good",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "mop.webp"
     },
@@ -1824,7 +1824,7 @@
       "slug": "nexus-kcr",
       "name": "Vexus Crimson (VKCR) KCR",
       "value": 6,
-      "tier": "A+",
+      "tier": "A-",
       "demand": "Below Average",
       "rarity": "epic",
       "img": "nexuskcr.webp"
@@ -1842,7 +1842,7 @@
       "slug": "noob-twoh",
       "name": "The Noob Over Heaven (NOOB) TWOH",
       "value": 6,
-      "tier": "A+",
+      "tier": "A-",
       "demand": "Below Average",
       "rarity": "common",
       "img": "noobtwoh.webp"
@@ -1878,7 +1878,7 @@
       "slug": "orasmith-aerosmith",
       "name": "Cursed Aero Platinum (ORASMITH) AEROSMITH",
       "value": 6,
-      "tier": "A+",
+      "tier": "A-",
       "demand": "Average",
       "rarity": "epic",
       "img": "orasmithaerosmith.webp"
@@ -2003,9 +2003,9 @@
     {
       "slug": "pilgrim-platinum-sptw",
       "name": "Pilgrim Platinum SPTW",
-      "value": 32,
+      "value": 29,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "pilgrim_platinum_sptw.webp"
     },
@@ -2138,9 +2138,9 @@
     {
       "slug": "roasted-turkey-mr",
       "name": "Roasted Turkey (RT) MR",
-      "value": 60,
+      "value": 55,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "Epic",
       "img": "roasted_turkey_mr.webp"
     },
@@ -2211,7 +2211,7 @@
       "slug": "scp-049-kqbtd",
       "name": "Scp-049 Kqbtd",
       "value": 17,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Average",
       "rarity": "legendary",
       "img": "scp049kqbtd.webp"
@@ -2409,7 +2409,7 @@
       "slug": "spirit-bomb-anubis",
       "name": "Spirit Bomb Sword (SBS) ANUBIS",
       "value": 15,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Average",
       "rarity": "epic",
       "img": "spiritbomb.webp"
@@ -2499,7 +2499,7 @@
       "slug": "sumo-sp",
       "name": "Sumo Platinum (SUMO Sptw) Sptw",
       "value": 5.5,
-      "tier": "A+",
+      "tier": "A-",
       "demand": "Bad",
       "rarity": "uncommon",
       "img": "sumosp.webp"
@@ -2508,7 +2508,7 @@
       "slug": "sumo-sptw",
       "name": "Sumo Platinum (SUMO Sp) Sp",
       "value": 6,
-      "tier": "A+",
+      "tier": "A-",
       "demand": "Average",
       "rarity": "uncommon",
       "img": "sumosptw.webp"
@@ -2517,7 +2517,7 @@
       "slug": "sumo-tw",
       "name": "Sumo World (SUMO TW) TW",
       "value": 5,
-      "tier": "A+",
+      "tier": "A-",
       "demand": "Below Average",
       "rarity": "uncommon",
       "img": "sumotw.webp"
@@ -2561,7 +2561,7 @@
     {
       "slug": "the-doorman-mp",
       "name": "The Doorman MP",
-      "value": 38,
+      "value": 35,
       "tier": "S",
       "demand": "Bad",
       "rarity": "Legendary",
@@ -2615,9 +2615,9 @@
     {
       "slug": "tomb-crypt-ta4",
       "name": "Tomb Crypt Tusk (TCT) TA4",
-      "value": 51,
+      "value": 55,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Above Average",
       "rarity": "legendary",
       "img": "tombcryptta4.webp"
     },
@@ -2733,7 +2733,7 @@
       "slug": "twuh-twoh",
       "name": "The World Under Hell (TWUH) TWOH",
       "value": 20,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Average",
       "rarity": "uncommon",
       "img": "twuh.webp"
@@ -2742,7 +2742,7 @@
       "slug": "tyrant-kc",
       "name": "Tyrant Crimson (TKC) KC",
       "value": 15,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Below Average",
       "rarity": "epic",
       "img": "tyrantkc.webp"
@@ -2895,7 +2895,7 @@
       "slug": "volcanic-diamond-cdr",
       "name": "Volcanic Diamond CDR",
       "value": 19,
-      "tier": "S",
+      "tier": "A+",
       "demand": "Bad",
       "rarity": "Common",
       "img": "volcanicdiamondcdr.webp"
