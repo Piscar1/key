@@ -3786,6 +3786,24 @@
       "Instances": 302,
       "CreatedAt": "2026-12-05T08:32:01.694Z",
       "File": "models/pending_04b7db40bb2afe70df40c90fa22c5309fd149d4ef2b565004c1353a4bde31ed1.rbxmx"
+    },
+    "Six Pistols|Nerf Jolt": {
+      "Stand": "Six Pistols",
+      "Skin": "Nerf Jolt",
+      "ExportVersion": 6,
+      "Bytes": 31454,
+      "SHA256": "93f5e7baeeb2dadebea34c208ee72a7f7f9fe3e29a49ce2fb99a850b77a07ef4",
+      "Instances": 47,
+      "File": "models/added_93f5e7baeeb2dadebea34c208ee72a7f.rbxmx"
+    },
+    "Mr. President|Old President": {
+      "Stand": "Mr. President",
+      "Skin": "Old President",
+      "ExportVersion": 6,
+      "Bytes": 322531,
+      "SHA256": "9ed63cf63d1cad55ab198935300d0ee992dddc371cba2fc63106e35db0b59c5d",
+      "Instances": 254,
+      "File": "models/added_9ed63cf63d1cad55ab198935300d0ee9.rbxmx"
     }
   }
 }
