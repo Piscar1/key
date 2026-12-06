@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -986,7 +986,7 @@
     {
       "slug": "frostbite-kq",
       "name": "Frostbite (FB) KQ",
-      "value": 57,
+      "value": 67,
       "tier": "S",
       "demand": "Good",
       "rarity": "epic",
