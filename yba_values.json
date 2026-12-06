@@ -590,9 +590,9 @@
     {
       "slug": "deadeye-drifter-twau",
       "name": "Deadeye Drifter (DDTWAU)",
-      "value": 29,
+      "value": 25,
       "tier": "S",
-      "demand": "Horrible",
+      "demand": "Bad",
       "rarity": "Legendary",
       "img": "ddtwau.webp"
     },
@@ -2203,7 +2203,7 @@
       "name": "SCARY WORLD TWAU",
       "value": 50,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "scary_world_twau.webp"
     },
