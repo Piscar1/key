@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -295,7 +295,7 @@
       "name": "Booette (BOO) STW",
       "value": 175,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "legendary",
       "img": "booettestw.webp"
     },
