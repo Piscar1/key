@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -592,7 +592,7 @@
       "name": "Deadeye Drifter (DDTWAU)",
       "value": 25,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Legendary",
       "img": "ddtwau.webp"
     },
@@ -1285,7 +1285,7 @@
       "name": "Jack-o-platinum (JSP) SP",
       "value": 21,
       "tier": "A+",
-      "demand": "Below Average",
+      "demand": "Average",
       "rarity": "epic",
       "img": "jacksp.webp"
     },
