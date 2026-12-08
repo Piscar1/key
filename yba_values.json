@@ -266,7 +266,7 @@
     {
       "slug": "bondrewd-dd",
       "name": "Bondrewd DD",
-      "value": 83,
+      "value": 70,
       "tier": "S",
       "demand": "Bad",
       "rarity": "Legendary",
@@ -581,7 +581,7 @@
     {
       "slug": "dark-determination-ta4",
       "name": "Dark Determination (DDT) TA4",
-      "value": 41,
+      "value": 49,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "epic",
@@ -986,7 +986,7 @@
     {
       "slug": "frostbite-kq",
       "name": "Frostbite (FB) KQ",
-      "value": 67,
+      "value": 70,
       "tier": "S",
       "demand": "Good",
       "rarity": "epic",
@@ -1024,7 +1024,7 @@
       "name": "Ghost World (GTW) TW",
       "value": 85,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Average",
       "rarity": "legendary",
       "img": "ghosttw.webp"
     },
@@ -2264,7 +2264,7 @@
     {
       "slug": "shadow-the-world-tw",
       "name": "Shadow The World (STW TW) TW",
-      "value": 110,
+      "value": 115,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "epic",
@@ -2309,9 +2309,9 @@
     {
       "slug": "smelter-chariot-scr",
       "name": "Smelter Chariot SCR",
-      "value": 12,
+      "value": 9,
       "tier": "A+",
-      "demand": "Below Average",
+      "demand": "Bad",
       "rarity": "Uncommon",
       "img": "smelter_chariot_scr.webp"
     },
@@ -2615,10 +2615,10 @@
     {
       "slug": "tomb-crypt-ta4",
       "name": "Tomb Crypt Tusk (TCT) TA4",
-      "value": 55,
+      "value": 63,
       "tier": "S",
-      "demand": "Above Average",
-      "rarity": "legendary",
+      "demand": "Good",
+      "rarity": "Legendary",
       "img": "tombcryptta4.webp"
     },
     {
@@ -2840,7 +2840,7 @@
     {
       "slug": "v4-stw",
       "name": "Shadow (V4) STW",
-      "value": 160,
+      "value": 165,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "epic",
@@ -3020,7 +3020,7 @@
     {
       "slug": "zamasu-twoh",
       "name": "Fused Zamasu (ZAM) TWOH",
-      "value": 120,
+      "value": 125,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
