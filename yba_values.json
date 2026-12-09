@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -2219,9 +2219,9 @@
     {
       "slug": "scp-106-dd",
       "name": "Scp 106 DD",
-      "value": 215,
+      "value": 175,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Horrible",
       "rarity": "Legendary",
       "img": "scp_106_dd.webp"
     },
@@ -2804,7 +2804,7 @@
     {
       "slug": "v1-tw",
       "name": "The Waifu (V1) TW",
-      "value": 245,
+      "value": 260,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "EPIC",
@@ -2939,7 +2939,7 @@
     {
       "slug": "wendigo-ta4",
       "name": "Wendigo (WENDI) TA4",
-      "value": 305,
+      "value": 335,
       "tier": "S",
       "demand": "Good",
       "rarity": "Legendary",
