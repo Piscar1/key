@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -482,9 +482,9 @@
     {
       "slug": "crazy-idol-requiem-cdr",
       "name": "Crazy Idol Requiem CDR",
-      "value": 555,
+      "value": 515,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Legendary",
       "img": "crazy_idol_requiem_cdr.webp"
     },
@@ -761,9 +761,9 @@
     {
       "slug": "electric-turkey-rhcp",
       "name": "Electric Turkey (ET) RHCP",
-      "value": 35,
+      "value": 32,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Bad",
       "rarity": "Epic",
       "img": "electric_turkey_rhcp.webp"
     },
@@ -986,7 +986,7 @@
     {
       "slug": "frostbite-kq",
       "name": "Frostbite (FB) KQ",
-      "value": 70,
+      "value": 73,
       "tier": "S",
       "demand": "Good",
       "rarity": "epic",
@@ -2120,7 +2120,7 @@
     {
       "slug": "revenant-diamond-cdr",
       "name": "Revenant Diamond CDR",
-      "value": 705,
+      "value": 720,
       "tier": "S",
       "demand": "Good",
       "rarity": "Epic",
@@ -2264,9 +2264,9 @@
     {
       "slug": "shadow-the-world-tw",
       "name": "Shadow The World (STW TW) TW",
-      "value": 115,
+      "value": 123,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Good",
       "rarity": "epic",
       "img": "stwtw.webp"
     },
@@ -2939,7 +2939,7 @@
     {
       "slug": "wendigo-ta4",
       "name": "Wendigo (WENDI) TA4",
-      "value": 335,
+      "value": 345,
       "tier": "S",
       "demand": "Good",
       "rarity": "Legendary",
@@ -2975,7 +2975,7 @@
     {
       "slug": "xenoraptor-sm",
       "name": "XENORAPTOR SM",
-      "value": 540,
+      "value": 555,
       "tier": "S",
       "demand": "Good",
       "rarity": "Legendary",
