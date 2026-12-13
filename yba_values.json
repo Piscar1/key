@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -266,7 +266,7 @@
     {
       "slug": "bondrewd-dd",
       "name": "Bondrewd DD",
-      "value": 66,
+      "value": 58,
       "tier": "S",
       "demand": "Bad",
       "rarity": "Legendary",
@@ -293,7 +293,7 @@
     {
       "slug": "booette-stw",
       "name": "Booette (BOO) STW",
-      "value": 165,
+      "value": 155,
       "tier": "S",
       "demand": "Below Average",
       "rarity": "legendary",
@@ -313,7 +313,7 @@
       "name": "BRIDE'S REQUIEM CDR",
       "value": 850,
       "tier": "S",
-      "demand": "Very Demanded",
+      "demand": "Good",
       "rarity": "Epic",
       "img": "brides_requiem_cdr.webp"
     },
@@ -581,7 +581,7 @@
     {
       "slug": "dark-determination-ta4",
       "name": "Dark Determination (DDT) TA4",
-      "value": 53,
+      "value": 59,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "epic",
@@ -752,17 +752,17 @@
     {
       "slug": "electric-turkey-cpau",
       "name": "Electric Turkey (ETAU) CPAU",
-      "value": 29,
-      "tier": "S",
-      "demand": "Below Average",
+      "value": 14,
+      "tier": "A+",
+      "demand": "Bad",
       "rarity": "Epic",
       "img": "electric_turkey_cpau.webp"
     },
     {
       "slug": "electric-turkey-rhcp",
       "name": "Electric Turkey (ET) RHCP",
-      "value": 32,
-      "tier": "S",
+      "value": 23,
+      "tier": "A+",
       "demand": "Bad",
       "rarity": "Epic",
       "img": "electric_turkey_rhcp.webp"
@@ -1067,9 +1067,9 @@
     {
       "slug": "gojo-stw",
       "name": "Go/jo STW",
-      "value": 56,
+      "value": 60,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Above Average",
       "rarity": "legendary",
       "img": "gojostw.webp"
     },
@@ -1427,9 +1427,9 @@
     {
       "slug": "lightbringer-twoh",
       "name": "Lightbringer (LB) TWOH",
-      "value": 31,
+      "value": 34,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Above Average",
       "rarity": "legendary",
       "img": "lightbringertwoh.webp"
     },
@@ -1994,17 +1994,17 @@
     {
       "slug": "pilgrim-platinum-sp",
       "name": "Pilgrim Platinum SP",
-      "value": 55,
+      "value": 43,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Bad",
       "rarity": "Epic",
       "img": "pilgrim_platinum_sp.webp"
     },
     {
       "slug": "pilgrim-platinum-sptw",
       "name": "Pilgrim Platinum SPTW",
-      "value": 29,
-      "tier": "S",
+      "value": 20,
+      "tier": "A+",
       "demand": "Below Average",
       "rarity": "Epic",
       "img": "pilgrim_platinum_sptw.webp"
@@ -2122,7 +2122,7 @@
       "name": "Revenant Diamond CDR",
       "value": 720,
       "tier": "S",
-      "demand": "Good",
+      "demand": "Above Average",
       "rarity": "Epic",
       "img": "revenant_diamond_cdr.webp"
     },
@@ -2138,9 +2138,9 @@
     {
       "slug": "roasted-turkey-mr",
       "name": "Roasted Turkey (RT) MR",
-      "value": 55,
+      "value": 52,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "roasted_turkey_mr.webp"
     },
@@ -2192,9 +2192,9 @@
     {
       "slug": "scarecrow-scr",
       "name": "Scarecrow SCR",
-      "value": 220,
+      "value": 235,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Good",
       "rarity": "Epic",
       "img": "scarecrow_scr.webp"
     },
@@ -2219,7 +2219,7 @@
     {
       "slug": "scp-106-dd",
       "name": "Scp 106 DD",
-      "value": 175,
+      "value": 150,
       "tier": "S",
       "demand": "Horrible",
       "rarity": "Legendary",
@@ -2264,7 +2264,7 @@
     {
       "slug": "shadow-the-world-tw",
       "name": "Shadow The World (STW TW) TW",
-      "value": 123,
+      "value": 135,
       "tier": "S",
       "demand": "Good",
       "rarity": "epic",
@@ -2480,9 +2480,9 @@
     {
       "slug": "stwoh",
       "name": "Shadow The World (STWOH) TWOH",
-      "value": 37,
+      "value": 41,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Above Average",
       "rarity": "Epic",
       "img": "stwoh.webp"
     },
@@ -2615,7 +2615,7 @@
     {
       "slug": "tomb-crypt-ta4",
       "name": "Tomb Crypt Tusk (TCT) TA4",
-      "value": 73,
+      "value": 83,
       "tier": "S",
       "demand": "Good",
       "rarity": "Legendary",
@@ -2804,7 +2804,7 @@
     {
       "slug": "v1-tw",
       "name": "The Waifu (V1) TW",
-      "value": 260,
+      "value": 270,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "EPIC",
@@ -2840,9 +2840,9 @@
     {
       "slug": "v4-stw",
       "name": "Shadow (V4) STW",
-      "value": 165,
+      "value": 150,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Bad",
       "rarity": "epic",
       "img": "v4stw.webp"
     },
@@ -2896,7 +2896,7 @@
       "name": "Volcanic Diamond CDR",
       "value": 19,
       "tier": "A+",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Common",
       "img": "volcanicdiamondcdr.webp"
     },
@@ -2939,7 +2939,7 @@
     {
       "slug": "wendigo-ta4",
       "name": "Wendigo (WENDI) TA4",
-      "value": 345,
+      "value": 355,
       "tier": "S",
       "demand": "Good",
       "rarity": "Legendary",
@@ -3020,7 +3020,7 @@
     {
       "slug": "zamasu-twoh",
       "name": "Fused Zamasu (ZAM) TWOH",
-      "value": 130,
+      "value": 140,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
