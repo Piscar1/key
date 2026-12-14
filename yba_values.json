@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -2028,6 +2028,24 @@
       "img": "pillage_and_plunder_sw_gb.webp"
     },
     {
+      "slug": "pine-ge",
+      "name": "Pine Experience (PGE) GE",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "pine_ge.webp"
+    },
+    {
+      "slug": "pine-ger",
+      "name": "Pine Experience (PGER)",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Uncommon",
+      "img": "pine_ger.webp"
+    },
+    {
       "slug": "pinky-fingers-sf",
       "name": "Pinky Fingers SF",
       "value": 0,
@@ -2091,6 +2109,15 @@
       "img": "red_cpau.webp"
     },
     {
+      "slug": "red-nose-monster-sm",
+      "name": "Red-Nose Monster (RNM, Rudolph) SM",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Epic",
+      "img": "red_nose_monster_sm.webp"
+    },
+    {
       "slug": "red-rhcp",
       "name": "Actually Red Hot Chilli Pepper (ARHCP)",
       "value": 0,
@@ -2098,6 +2125,15 @@
       "demand": "Horrible",
       "rarity": "Common",
       "img": "redrhcp.webp"
+    },
+    {
+      "slug": "regal-aurora-twoh",
+      "name": "Regal Aurora (RA) TWOH",
+      "value": 0,
+      "tier": "F",
+      "demand": "Average",
+      "rarity": "Legendary",
+      "img": "regal_aurora_twoh.webp"
     },
     {
       "slug": "retro-sm",
