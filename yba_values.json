@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -2130,7 +2130,7 @@
       "slug": "regal-aurora-twoh",
       "name": "Regal Aurora (RA) TWOH",
       "value": 0,
-      "tier": "F",
+      "tier": "S",
       "demand": "Average",
       "rarity": "Legendary",
       "img": "regal_aurora_twoh.webp"
