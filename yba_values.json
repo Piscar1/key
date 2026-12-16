@@ -293,9 +293,9 @@
     {
       "slug": "booette-stw",
       "name": "Booette (BOO) STW",
-      "value": 155,
+      "value": 135,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Horrible",
       "rarity": "legendary",
       "img": "booettestw.webp"
     },
@@ -1042,7 +1042,7 @@
       "name": "Gilded Diamond CDR",
       "value": 23,
       "tier": "A+",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Uncommon",
       "img": "gildeddiamondcdr.webp"
     },
@@ -2516,7 +2516,7 @@
     {
       "slug": "stwoh",
       "name": "Shadow The World (STWOH) TWOH",
-      "value": 41,
+      "value": 49,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "Epic",
@@ -2840,7 +2840,7 @@
     {
       "slug": "v1-tw",
       "name": "The Waifu (V1) TW",
-      "value": 270,
+      "value": 285,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "EPIC",
@@ -2876,9 +2876,9 @@
     {
       "slug": "v4-stw",
       "name": "Shadow (V4) STW",
-      "value": 150,
+      "value": 120,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Horrible",
       "rarity": "epic",
       "img": "v4stw.webp"
     },
