@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -484,7 +484,7 @@
       "name": "Crazy Idol Requiem CDR",
       "value": 515,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Average",
       "rarity": "Legendary",
       "img": "crazy_idol_requiem_cdr.webp"
     },
@@ -581,7 +581,7 @@
     {
       "slug": "dark-determination-ta4",
       "name": "Dark Determination (DDT) TA4",
-      "value": 59,
+      "value": 61,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "epic",
@@ -1067,7 +1067,7 @@
     {
       "slug": "gojo-stw",
       "name": "Go/jo STW",
-      "value": 60,
+      "value": 72,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
@@ -1427,7 +1427,7 @@
     {
       "slug": "lightbringer-twoh",
       "name": "Lightbringer (LB) TWOH",
-      "value": 34,
+      "value": 42,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
@@ -2131,7 +2131,7 @@
       "name": "Regal Aurora (RA) TWOH",
       "value": 0,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Very Demanded",
       "rarity": "Legendary",
       "img": "regal_aurora_twoh.webp"
     },
@@ -2255,7 +2255,7 @@
     {
       "slug": "scp-106-dd",
       "name": "Scp 106 DD",
-      "value": 150,
+      "value": 140,
       "tier": "S",
       "demand": "Horrible",
       "rarity": "Legendary",
@@ -2300,7 +2300,7 @@
     {
       "slug": "shadow-the-world-tw",
       "name": "Shadow The World (STW TW) TW",
-      "value": 135,
+      "value": 150,
       "tier": "S",
       "demand": "Good",
       "rarity": "epic",
@@ -2651,7 +2651,7 @@
     {
       "slug": "tomb-crypt-ta4",
       "name": "Tomb Crypt Tusk (TCT) TA4",
-      "value": 83,
+      "value": 100,
       "tier": "S",
       "demand": "Good",
       "rarity": "Legendary",
@@ -3056,7 +3056,7 @@
     {
       "slug": "zamasu-twoh",
       "name": "Fused Zamasu (ZAM) TWOH",
-      "value": 140,
+      "value": 150,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
