@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -311,9 +311,9 @@
     {
       "slug": "brides-requiem-cdr",
       "name": "BRIDE'S REQUIEM CDR",
-      "value": 850,
+      "value": 750,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Bad",
       "rarity": "Epic",
       "img": "brides_requiem_cdr.webp"
     },
@@ -340,7 +340,7 @@
       "name": "Candy Cane World (CCSTW) STW",
       "value": 51,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Above Average",
       "rarity": "epic",
       "img": "ccstw.webp"
     },
@@ -1067,7 +1067,7 @@
     {
       "slug": "gojo-stw",
       "name": "Go/jo STW",
-      "value": 72,
+      "value": 81,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
@@ -1427,7 +1427,7 @@
     {
       "slug": "lightbringer-twoh",
       "name": "Lightbringer (LB) TWOH",
-      "value": 42,
+      "value": 52,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
@@ -2030,18 +2030,18 @@
     {
       "slug": "pine-ge",
       "name": "Pine Experience (PGE) GE",
-      "value": 0,
-      "tier": "F",
-      "demand": "Average",
+      "value": 21,
+      "tier": "A+",
+      "demand": "Below Average",
       "rarity": "Uncommon",
       "img": "pine_ge.webp"
     },
     {
       "slug": "pine-ger",
       "name": "Pine Experience (PGER)",
-      "value": 0,
-      "tier": "F",
-      "demand": "Average",
+      "value": 9,
+      "tier": "A+",
+      "demand": "Bad",
       "rarity": "Uncommon",
       "img": "pine_ger.webp"
     },
@@ -2158,7 +2158,7 @@
       "name": "Revenant Diamond CDR",
       "value": 720,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "Epic",
       "img": "revenant_diamond_cdr.webp"
     },
@@ -2228,7 +2228,7 @@
     {
       "slug": "scarecrow-scr",
       "name": "Scarecrow SCR",
-      "value": 235,
+      "value": 255,
       "tier": "S",
       "demand": "Good",
       "rarity": "Epic",
@@ -2237,9 +2237,9 @@
     {
       "slug": "scary-world-twau",
       "name": "SCARY WORLD TWAU",
-      "value": 50,
+      "value": 46,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Bad",
       "rarity": "Epic",
       "img": "scary_world_twau.webp"
     },
@@ -2255,7 +2255,7 @@
     {
       "slug": "scp-106-dd",
       "name": "Scp 106 DD",
-      "value": 140,
+      "value": 130,
       "tier": "S",
       "demand": "Horrible",
       "rarity": "Legendary",
@@ -2300,7 +2300,7 @@
     {
       "slug": "shadow-the-world-tw",
       "name": "Shadow The World (STW TW) TW",
-      "value": 150,
+      "value": 170,
       "tier": "S",
       "demand": "Good",
       "rarity": "epic",
@@ -2651,9 +2651,9 @@
     {
       "slug": "tomb-crypt-ta4",
       "name": "Tomb Crypt Tusk (TCT) TA4",
-      "value": 100,
+      "value": 110,
       "tier": "S",
-      "demand": "Good",
+      "demand": "Above Average",
       "rarity": "Legendary",
       "img": "tombcryptta4.webp"
     },
@@ -3056,7 +3056,7 @@
     {
       "slug": "zamasu-twoh",
       "name": "Fused Zamasu (ZAM) TWOH",
-      "value": 150,
+      "value": 155,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
