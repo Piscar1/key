@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -293,7 +293,7 @@
     {
       "slug": "booette-stw",
       "name": "Booette (BOO) STW",
-      "value": 135,
+      "value": 115,
       "tier": "S",
       "demand": "Horrible",
       "rarity": "legendary",
@@ -482,9 +482,9 @@
     {
       "slug": "crazy-idol-requiem-cdr",
       "name": "Crazy Idol Requiem CDR",
-      "value": 515,
+      "value": 530,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Above Average",
       "rarity": "Legendary",
       "img": "crazy_idol_requiem_cdr.webp"
     },
@@ -988,7 +988,7 @@
       "name": "Frostbite (FB) KQ",
       "value": 73,
       "tier": "S",
-      "demand": "Good",
+      "demand": "Average",
       "rarity": "epic",
       "img": "frostbitekq.webp"
     },
@@ -2516,7 +2516,7 @@
     {
       "slug": "stwoh",
       "name": "Shadow The World (STWOH) TWOH",
-      "value": 49,
+      "value": 57,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "Epic",
@@ -2840,7 +2840,7 @@
     {
       "slug": "v1-tw",
       "name": "The Waifu (V1) TW",
-      "value": 285,
+      "value": 300,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "EPIC",
@@ -2876,7 +2876,7 @@
     {
       "slug": "v4-stw",
       "name": "Shadow (V4) STW",
-      "value": 120,
+      "value": 90,
       "tier": "S",
       "demand": "Horrible",
       "rarity": "epic",
