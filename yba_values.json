@@ -338,7 +338,7 @@
     {
       "slug": "candy-cane-stw",
       "name": "Candy Cane World (CCSTW) STW",
-      "value": 51,
+      "value": 57,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "epic",
@@ -1994,7 +1994,7 @@
     {
       "slug": "pilgrim-platinum-sp",
       "name": "Pilgrim Platinum SP",
-      "value": 43,
+      "value": 33,
       "tier": "S",
       "demand": "Bad",
       "rarity": "Epic",
@@ -2174,9 +2174,9 @@
     {
       "slug": "roasted-turkey-mr",
       "name": "Roasted Turkey (RT) MR",
-      "value": 52,
+      "value": 36,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Bad",
       "rarity": "Epic",
       "img": "roasted_turkey_mr.webp"
     },
@@ -2599,7 +2599,7 @@
       "name": "The Doorman MP",
       "value": 35,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Average",
       "rarity": "Legendary",
       "img": "the_doorman_mp.webp"
     },
@@ -2977,7 +2977,7 @@
       "name": "Wendigo (WENDI) TA4",
       "value": 355,
       "tier": "S",
-      "demand": "Good",
+      "demand": "Above Average",
       "rarity": "Legendary",
       "img": "wendigota4.webp"
     },
@@ -3056,7 +3056,7 @@
     {
       "slug": "zamasu-twoh",
       "name": "Fused Zamasu (ZAM) TWOH",
-      "value": 155,
+      "value": 160,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
