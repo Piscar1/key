@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -311,7 +311,7 @@
     {
       "slug": "brides-requiem-cdr",
       "name": "BRIDE'S REQUIEM CDR",
-      "value": 750,
+      "value": 690,
       "tier": "S",
       "demand": "Bad",
       "rarity": "Epic",
@@ -482,9 +482,9 @@
     {
       "slug": "crazy-idol-requiem-cdr",
       "name": "Crazy Idol Requiem CDR",
-      "value": 530,
+      "value": 540,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Good",
       "rarity": "Legendary",
       "img": "crazy_idol_requiem_cdr.webp"
     },
@@ -727,7 +727,7 @@
       "name": "Diva Down DD",
       "value": 175,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "Legendary",
       "img": "divadowndd.webp"
     },
@@ -761,7 +761,7 @@
     {
       "slug": "electric-turkey-rhcp",
       "name": "Electric Turkey (ET) RHCP",
-      "value": 23,
+      "value": 21,
       "tier": "A+",
       "demand": "Bad",
       "rarity": "Epic",
@@ -2156,9 +2156,9 @@
     {
       "slug": "revenant-diamond-cdr",
       "name": "Revenant Diamond CDR",
-      "value": 720,
+      "value": 700,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "revenant_diamond_cdr.webp"
     },
@@ -2237,9 +2237,9 @@
     {
       "slug": "scary-world-twau",
       "name": "SCARY WORLD TWAU",
-      "value": 46,
+      "value": 45,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "scary_world_twau.webp"
     },
@@ -2255,9 +2255,9 @@
     {
       "slug": "scp-106-dd",
       "name": "Scp 106 DD",
-      "value": 130,
+      "value": 110,
       "tier": "S",
-      "demand": "Horrible",
+      "demand": "Bad",
       "rarity": "Legendary",
       "img": "scp_106_dd.webp"
     },
@@ -2869,7 +2869,7 @@
       "name": "The Waifu Over Heaven (V3) TWOH",
       "value": 165,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "legendary",
       "img": "v3.webp"
     },
@@ -3013,7 +3013,7 @@
       "name": "XENORAPTOR SM",
       "value": 555,
       "tier": "S",
-      "demand": "Good",
+      "demand": "Above Average",
       "rarity": "Legendary",
       "img": "xenoraptor_sm.webp"
     },
