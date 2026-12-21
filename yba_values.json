@@ -266,9 +266,9 @@
     {
       "slug": "bondrewd-dd",
       "name": "Bondrewd DD",
-      "value": 58,
+      "value": 56,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Legendary",
       "img": "bondrewddd.webp"
     },
@@ -293,7 +293,7 @@
     {
       "slug": "booette-stw",
       "name": "Booette (BOO) STW",
-      "value": 115,
+      "value": 100,
       "tier": "S",
       "demand": "Horrible",
       "rarity": "legendary",
@@ -1067,7 +1067,7 @@
     {
       "slug": "gojo-stw",
       "name": "Go/jo STW",
-      "value": 81,
+      "value": 90,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
@@ -1427,7 +1427,7 @@
     {
       "slug": "lightbringer-twoh",
       "name": "Lightbringer (LB) TWOH",
-      "value": 52,
+      "value": 64,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
@@ -1994,9 +1994,9 @@
     {
       "slug": "pilgrim-platinum-sp",
       "name": "Pilgrim Platinum SP",
-      "value": 33,
+      "value": 32,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "pilgrim_platinum_sp.webp"
     },
@@ -2174,7 +2174,7 @@
     {
       "slug": "roasted-turkey-mr",
       "name": "Roasted Turkey (RT) MR",
-      "value": 36,
+      "value": 31,
       "tier": "S",
       "demand": "Bad",
       "rarity": "Epic",
@@ -2516,7 +2516,7 @@
     {
       "slug": "stwoh",
       "name": "Shadow The World (STWOH) TWOH",
-      "value": 57,
+      "value": 66,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "Epic",
@@ -2876,7 +2876,7 @@
     {
       "slug": "v4-stw",
       "name": "Shadow (V4) STW",
-      "value": 95,
+      "value": 75,
       "tier": "S",
       "demand": "Horrible",
       "rarity": "epic",
