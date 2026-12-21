@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -2293,7 +2293,7 @@
       "name": "Shadow The World (STW STW) STW",
       "value": 100,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Above Average",
       "rarity": "epic",
       "img": "stwstw.webp"
     },
@@ -2840,7 +2840,7 @@
     {
       "slug": "v1-tw",
       "name": "The Waifu (V1) TW",
-      "value": 300,
+      "value": 305,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "EPIC",
