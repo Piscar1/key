@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -412,7 +412,7 @@
       "name": "Chopper CDR",
       "value": 330,
       "tier": "S",
-      "demand": "Average",
+      "demand": "Below Average",
       "rarity": "Legendary",
       "img": "choppercdr.webp"
     },
@@ -1591,7 +1591,7 @@
       "name": "Mirage Of Phantoms (MOP) TWOH",
       "value": 110,
       "tier": "S",
-      "demand": "Below Average",
+      "demand": "Average",
       "rarity": "Epic",
       "img": "mop.webp"
     },
@@ -2228,7 +2228,7 @@
     {
       "slug": "scarecrow-scr",
       "name": "Scarecrow SCR",
-      "value": 255,
+      "value": 300,
       "tier": "S",
       "demand": "Good",
       "rarity": "Epic",
