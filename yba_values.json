@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -311,9 +311,9 @@
     {
       "slug": "brides-requiem-cdr",
       "name": "BRIDE'S REQUIEM CDR",
-      "value": 690,
+      "value": 680,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "brides_requiem_cdr.webp"
     },
@@ -482,7 +482,7 @@
     {
       "slug": "crazy-idol-requiem-cdr",
       "name": "Crazy Idol Requiem CDR",
-      "value": 540,
+      "value": 590,
       "tier": "S",
       "demand": "Good",
       "rarity": "Legendary",
@@ -2156,7 +2156,7 @@
     {
       "slug": "revenant-diamond-cdr",
       "name": "Revenant Diamond CDR",
-      "value": 700,
+      "value": 660,
       "tier": "S",
       "demand": "Below Average",
       "rarity": "Epic",
@@ -2300,7 +2300,7 @@
     {
       "slug": "shadow-the-world-tw",
       "name": "Shadow The World (STW TW) TW",
-      "value": 170,
+      "value": 180,
       "tier": "S",
       "demand": "Good",
       "rarity": "epic",
@@ -2842,7 +2842,7 @@
       "name": "The Waifu (V1) TW",
       "value": 305,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "EPIC",
       "img": "v1tw.webp"
     },
@@ -2977,7 +2977,7 @@
       "name": "Wendigo (WENDI) TA4",
       "value": 355,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "Legendary",
       "img": "wendigota4.webp"
     },
