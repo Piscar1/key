@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -293,9 +293,9 @@
     {
       "slug": "booette-stw",
       "name": "Booette (BOO) STW",
-      "value": 100,
+      "value": 80,
       "tier": "S",
-      "demand": "Horrible",
+      "demand": "Bad",
       "rarity": "legendary",
       "img": "booettestw.webp"
     },
@@ -583,7 +583,7 @@
       "name": "Dark Determination (DDT) TA4",
       "value": 61,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "epic",
       "img": "darkdeterminationta4.webp"
     },
@@ -2030,7 +2030,7 @@
     {
       "slug": "pine-ge",
       "name": "Pine Experience (PGE) GE",
-      "value": 21,
+      "value": 13,
       "tier": "A+",
       "demand": "Below Average",
       "rarity": "Uncommon",
@@ -2039,7 +2039,7 @@
     {
       "slug": "pine-ger",
       "name": "Pine Experience (PGER)",
-      "value": 9,
+      "value": 7,
       "tier": "A+",
       "demand": "Bad",
       "rarity": "Uncommon",
@@ -2111,9 +2111,9 @@
     {
       "slug": "red-nose-monster-sm",
       "name": "Red-Nose Monster (RNM, Rudolph) SM",
-      "value": 0,
-      "tier": "F",
-      "demand": "Average",
+      "value": 100,
+      "tier": "S",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "red_nose_monster_sm.webp"
     },
@@ -2176,7 +2176,7 @@
       "name": "Roasted Turkey (RT) MR",
       "value": 31,
       "tier": "S",
-      "demand": "Bad",
+      "demand": "Below Average",
       "rarity": "Epic",
       "img": "roasted_turkey_mr.webp"
     },
@@ -2518,7 +2518,7 @@
       "name": "Shadow The World (STWOH) TWOH",
       "value": 66,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "Epic",
       "img": "stwoh.webp"
     },
@@ -2653,7 +2653,7 @@
       "name": "Tomb Crypt Tusk (TCT) TA4",
       "value": 110,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Average",
       "rarity": "Legendary",
       "img": "tombcryptta4.webp"
     },
@@ -2876,7 +2876,7 @@
     {
       "slug": "v4-stw",
       "name": "Shadow (V4) STW",
-      "value": 75,
+      "value": 70,
       "tier": "S",
       "demand": "Horrible",
       "rarity": "epic",
