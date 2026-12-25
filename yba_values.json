@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "source": "ybavalues.com/calculator",
   "items": [
     {
@@ -338,7 +338,7 @@
     {
       "slug": "candy-cane-stw",
       "name": "Candy Cane World (CCSTW) STW",
-      "value": 57,
+      "value": 63,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "epic",
@@ -752,7 +752,7 @@
     {
       "slug": "electric-turkey-cpau",
       "name": "Electric Turkey (ETAU) CPAU",
-      "value": 14,
+      "value": 9,
       "tier": "A+",
       "demand": "Bad",
       "rarity": "Epic",
@@ -761,7 +761,7 @@
     {
       "slug": "electric-turkey-rhcp",
       "name": "Electric Turkey (ET) RHCP",
-      "value": 21,
+      "value": 14,
       "tier": "A+",
       "demand": "Bad",
       "rarity": "Epic",
@@ -1067,7 +1067,7 @@
     {
       "slug": "gojo-stw",
       "name": "Go/jo STW",
-      "value": 90,
+      "value": 95,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
@@ -1427,7 +1427,7 @@
     {
       "slug": "lightbringer-twoh",
       "name": "Lightbringer (LB) TWOH",
-      "value": 64,
+      "value": 70,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
@@ -1958,9 +1958,9 @@
     {
       "slug": "overseer-requiem-cdr",
       "name": "Overseer Requiem CDR",
-      "value": 850,
+      "value": 915,
       "tier": "S",
-      "demand": "Above Average",
+      "demand": "Good",
       "rarity": "Legendary",
       "img": "overseer_requiem_cdr.webp"
     },
@@ -2228,7 +2228,7 @@
     {
       "slug": "scarecrow-scr",
       "name": "Scarecrow SCR",
-      "value": 300,
+      "value": 315,
       "tier": "S",
       "demand": "Good",
       "rarity": "Epic",
@@ -3056,7 +3056,7 @@
     {
       "slug": "zamasu-twoh",
       "name": "Fused Zamasu (ZAM) TWOH",
-      "value": 160,
+      "value": 165,
       "tier": "S",
       "demand": "Above Average",
       "rarity": "legendary",
